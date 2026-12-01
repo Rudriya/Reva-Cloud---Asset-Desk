@@ -1,0 +1,561 @@
+asset_tag,serial_number,device_type,manufacturer,model,status,assigned_to,country,purchase_date,warranty_end,cost
+AD-2001,JJWEPLHBNO,laptop,Dell,XPS 13 9340,Assigned,Mia Bianchi,Japan,2024-09-11,2027-09-11,1612.0
+AD-2002,5CGXZUMDUPIE0,laptop,HP,EliteBook 860 G11,In Use,Luca Schmidt,India,2023-11-29,2026-11-29,1986.0
+AD-2003,5CGB1I7KJH,laptop,HP,EliteBook 860 G11,In Use,Astrid Yadav,United States,2023-04-24,2026-04-24,1989.0
+AD-2004,R92MKHDUJZC,laptop,Lenovo,ThinkPad L14 Gen 5,Spare,,United States,2026-06-01,2029-06-01,1067.0
+AD-2005,8P04INI3K,laptop,Dell,Latitude 5450,In Repair,,Canada,2021-08-12,2024-08-12,1254.0
+AD-2006,0HDBD2XEQ3,tablet,Microsoft,Surface Pro 10,Retired,,Germany,2021-04-10,2023-04-10,1419.0
+AD-2007,XPXXMSLE,monitor,Dell,U3224KB,Retired,,India,2022-04-27,2025-04-27,1580.0
+AD-2008,N0M4O1H4V5Z7,laptop,Asus,ExpertBook B9,In Use,Mateo Kapoor,United States,2023-03-09,2026-03-09,1724.0
+AD-2009,DMPWCBJJESRN,phone,Apple,iPhone SE 3,In Use,Julia Andersson,Singapore,2022-08-03,2024-08-03,535.0
+AD-2010,ET7G5WHBMX,monitor,BenQ,PD2705Q,In Use,Aditi Kowalski,India,2025-05-11,2028-05-11,498.0
+AD-2011,5CGD50DK6ZZ,laptop,HP,EliteBook 860 G11,In Repair,Fiona Rao,France,2021-10-16,2024-10-16,1770.0
+AD-2012,5CG7BLKV4SJ,monitor,HP,M27fq,Retired,,United States,2023-05-02,2026-05-02,294.0
+AD-2013,M160Z1761HI9,laptop,Asus,ExpertBook B9,In Use,Anders Okafor,India,2022-07-16,2025-07-16,1351.0
+AD-2014,DMPBLQXMPS,laptop,Apple,MacBook Air 15 M3,Retired,,United States,2022-05-10,2025-05-10,1430.0
+AD-2015,5CGXCR1DAY6JA,monitor,HP,M27fq,In Use,Ahmed Okafor,India,2025-07-12,2028-07-12,297.0
+AD-2016,DULL1K79N,monitor,Dell,P2425H,In Use,Sven Clarke,India,2023-12-17,2026-12-17,224.0
+AD-2017,0FSJIYYJI,laptop,Microsoft,Surface Laptop 6,In Stock,,Germany,2022-07-24,2025-07-24,1353.0
+AD-2018,R9ALMU2KYJT,laptop,Lenovo,ThinkPad T16 Gen 3,In Stock,,Japan,2023-07-15,2026-07-15,1271.0
+AD-2019,C028TQYUJNJGO,phone,Apple,iPhone 15 Pro,In Use,Aditi Shah,Germany,2026-01-18,2028-01-18,1087.0
+AD-2020,ETVVZI8KWDR,monitor,BenQ,PD2705Q,Retired,,United Kingdom,2022-03-24,2025-03-24,531.0
+AD-2021,7ZCMHJDFS,laptop,Dell,Latitude 5450,In Repair,,United Kingdom,2022-11-22,2025-11-22,1251.0
+AD-2022,C02ACX33366OD,phone,Apple,iPhone 15 Pro,In Use,Aisha Sousa,France,2025-01-09,2027-01-09,1147.0
+AD-2023,G5BWI2WI,laptop,Dell,XPS 13 9340,In Use,Ben Wagner,Netherlands,2022-10-23,2025-10-23,1810.0
+AD-2024,F793YO9WP,laptop,Apple,MacBook Pro 16 M3 Pro,In Repair,Wei Quinn,Germany,2025-12-17,2028-12-17,2802.0
+AD-2025,0HJT9W97RWG,tablet,Microsoft,Surface Pro 10,In Use,Erik Meyer,Canada,2023-12-05,2025-12-05,1041.0
+AD-2026,5CG4M4JX5U,laptop,HP,ProBook 440 G11,In Use,Omar Thomas,France,2025-07-04,2028-07-04,870.0
+AD-2027,FJGHK5KTY,phone,Apple,iPhone SE 3,In Use,Layla Tanaka,United States,2025-07-25,2027-07-25,474.0
+AD-2028,FYRGGBDRY9J,phone,Apple,iPhone SE 3,In Use,Ivan Hansen,India,2023-08-04,2025-08-04,466.0
+AD-2029,7SQ4GS46,laptop,Dell,XPS 13 9340,In Use,Layla Walsh,Ireland,2024-12-29,2027-12-29,1808.0
+AD-2030,PF020XH7J5,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Anna Thomas,United Kingdom,2023-12-27,2026-12-27,1113.0
+AD-2031,PF1GE9K8F,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Sven Silva,United States,2023-12-26,2026-12-26,940.0
+AD-2032,H0F77RK8,laptop,Dell,XPS 13 9340,In Use,Theo Singh,United Kingdom,2023-07-26,2026-07-26,1589.0
+AD-2033,5CG2HJPXFU1MA,laptop,HP,EliteBook 860 G11,In Repair,Ahmed Hansen,India,2024-11-19,2027-11-19,1735.0
+AD-2034,R9HWV2SL7L,laptop,Lenovo,ThinkPad T16 Gen 3,Retired,,Canada,2021-12-10,2024-12-10,1675.0
+AD-2035,JBTUO2RTB9,laptop,Dell,XPS 13 9340,In Use,Lars Iyer,Australia,2024-07-01,2027-07-01,1808.0
+AD-2036,R9ZGI2116,phone,Samsung,Galaxy S24,In Use,Ananya Lopez,India,2022-08-20,2024-08-20,740.0
+AD-2037,PFDDJJ4101,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Jana Rossi,France,2026-04-21,2029-04-21,1124.0
+AD-2038,N0WJFZKJM9RL,laptop,Asus,ExpertBook B9,In Use,Lina Hughes,Germany,2026-02-14,2029-02-14,1477.0
+AD-2039,5CGD3FMC06QS,laptop,HP,EliteBook 860 G11,In Stock,,Singapore,2026-11-22,2029-11-22,2072.0
+AD-2040,5CG0424QO6C5F,laptop,HP,ProBook 440 G11,In Stock,,India,2024-09-21,2027-09-21,1240.0
+AD-2041,0F9R6PRNI8J,laptop,Microsoft,Surface Laptop 6,In Use,Maya Schmidt,India,2023-12-14,2026-12-14,1242.0
+AD-2042,5CGINKPK9HGKH,laptop,HP,EliteBook 860 G11,In Stock,,Germany,2024-08-10,2027-08-10,1797.0
+AD-2043,R93XARBXH9GA,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Zoe Iyer,United States,2023-06-16,2026-06-16,1849.0
+AD-2044,R9VDM35HXO50,laptop,Lenovo,ThinkPad T16 Gen 3,In Stock,,United Kingdom,2022-08-20,2025-08-20,1782.0
+AD-2045,FXLK805F,phone,Apple,iPhone SE 3,Spare,,India,2021-12-31,2023-12-31,472.0
+AD-2046,404N6124828S,monitor,LG,27UP850N,Spare,,Netherlands,2022-06-26,2025-06-26,483.0
+AD-2047,5YWY31KEO,laptop,Dell,Latitude 5450,Retired,,United Kingdom,2021-01-29,2024-01-29,1425.0
+AD-2048,N0U21RNYT,laptop,Asus,ExpertBook B9,In Stock,,United States,2024-08-19,2027-08-19,1406.0
+AD-2049,F898OY8R,phone,Apple,iPhone 15 Pro,In Use,Sven Vega,Germany,2023-03-02,2025-03-02,1187.0
+AD-2050,0FNJN5G177,laptop,Microsoft,Surface Laptop 6,In Use,Sana Chen,Netherlands,2023-06-27,2026-06-27,1258.0
+AD-2051,FWIFMH4E4,laptop,Apple,MacBook Pro 16 M3 Pro,Spare,,United States,2024-01-11,2027-01-11,2639.0
+AD-2052,ZYG6T51IIGP,phone,Motorola,Moto G84,In Use,Omar Nguyen,Canada,2025-05-19,2027-05-19,249.0
+AD-2053,5CGUCKSBKDA1Q,laptop,HP,EliteBook 860 G11,In Use,Emma Bakker,India,2025-04-17,2028-04-17,1998.0
+AD-2054,R5XXEMTY3,phone,Samsung,Galaxy A35,In Repair,Tara Fernandez,United Kingdom,2024-02-11,2026-02-11,392.0
+AD-2055,78QMJPTI,monitor,Dell,U3224KB,In Use,Erik Singh,Germany,2022-11-24,2025-11-24,1943.0
+AD-2056,R5KRICP1K4,phone,Samsung,Galaxy S24,In Use,Amelia Kowalski,United States,2023-12-18,2025-12-18,822.0
+AD-2057,1BO55GQ94TUA,phone,Google,Pixel 8,In Use,Rohan Kim,India,2022-07-18,2024-07-18,663.0
+AD-2058,C0233KBQ6K3,tablet,Apple,iPad Pro 11 M4,In Stock,,United Kingdom,2023-10-29,2025-10-29,1142.0
+AD-2059,PFMBIH47JYF,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Hana Becker,Germany,2022-01-27,2025-01-27,1515.0
+AD-2060,R9DU7C28L,phone,Samsung,Galaxy S24,Assigned,Farah Shah,Germany,2023-08-31,2025-08-31,977.0
+AD-2061,ZYJUFMXXO,phone,Motorola,Moto G84,In Use,Mateo Schmidt,Canada,2026-01-21,2028-01-21,239.0
+AD-2062,FKW076T5729,laptop,Apple,MacBook Air 15 M3,In Stock,,Singapore,2024-06-25,2027-06-25,1552.0
+AD-2063,R57PK0JXNR,phone,Samsung,Galaxy S24,Retired,,United Kingdom,2020-12-10,2022-12-10,846.0
+AD-2064,0H5ZECWRJ9QS,laptop,Microsoft,Surface Laptop 6,In Stock,,France,2022-08-22,2025-08-22,1418.0
+AD-2065,C02XTIAK2G,phone,Apple,iPhone SE 3,In Use,Jana Zhang,United States,2025-03-31,2027-03-31,460.0
+AD-2066,5CGHE3L47GEU,laptop,HP,ProBook 440 G11,In Use,Ivan Vega,India,2024-10-08,2027-10-08,1163.0
+AD-2067,0HZF2PQDQXRA,tablet,Microsoft,Surface Pro 10,In Repair,,Australia,2021-11-06,2023-11-06,1154.0
+AD-2068,DRTKZN31B,laptop,Dell,Latitude 5450,In Stock,,India,2025-02-27,2028-02-27,1600.0
+AD-2069,0FWCGVHWI,laptop,Microsoft,Surface Laptop 6,In Use,Noor Murphy,Spain,2021-07-07,2024-07-07,1475.0
+AD-2070,EBNG0IKM3Y,laptop,Dell,Latitude 5450,In Use,Emma Zhang,Spain,2022-09-10,2025-09-10,1505.0
+AD-2071,5CGS9QKQAT,laptop,HP,ProBook 440 G11,In Use,Karan Murphy,Japan,2026-08-06,2029-08-06,1096.0
+AD-2072,M1IFV7CJK8,laptop,Asus,ExpertBook B9,In Repair,Alex Meyer,India,2025-06-21,2028-06-21,1767.0
+AD-2073,FRSMO2EBBL3,laptop,Apple,MacBook Air 15 M3,In Stock,,India,2021-02-05,2024-02-05,1498.0
+AD-2074,5CGQLZ9PE3,laptop,HP,EliteBook 860 G11,In Use,Yara Rao,Australia,2022-11-04,2025-11-04,1780.0
+AD-2075,DMPRTBRSPOAU1,laptop,Apple,MacBook Air 15 M3,Retired,,Singapore,2022-05-21,2025-05-21,1472.0
+AD-2076,C02IZS1LA8RFV,phone,Apple,iPhone SE 3,In Use,Felix Shah,Sweden,2024-01-22,2026-01-22,520.0
+AD-2077,5CGRBHMSS6,laptop,HP,EliteBook 860 G11,Retired,,Germany,2022-02-15,2025-02-15,1875.0
+AD-2078,PMY7EAS,laptop,Dell,XPS 13 9340,In Use,Maya Patel,United States,2025-12-26,2028-12-26,1815.0
+AD-2079,0I1CVT7R,laptop,Dell,XPS 13 9340,In Use,Hannah Brown,India,2022-10-16,2025-10-16,1441.0
+AD-2080,2YUPRO0D,laptop,Dell,Latitude 5450,In Use,Priya Vega,United Kingdom,2022-06-09,2025-06-09,1167.0
+AD-2081,R9XFZF0JLIT,phone,Samsung,Galaxy A35,In Use,Arjun Yadav,India,2024-04-28,2026-04-28,404.0
+AD-2082,R96UJCGMJ4QY,phone,Samsung,Galaxy S24,In Repair,,Germany,2025-06-03,2027-06-03,796.0
+AD-2083,5CG4MKGFTZT,laptop,HP,EliteBook 860 G11,In Use,Erik Tanaka,United States,2022-12-06,2025-12-06,1910.0
+AD-2084,5CGX9JBDR8VAF,laptop,HP,EliteBook 860 G11,In Stock,,France,2024-04-14,2027-04-14,1563.0
+AD-2085,R500WSQ1QI,tablet,Samsung,Galaxy Tab S9 FE,Spare,,Germany,2026-05-06,2028-05-06,381.0
+AD-2086,WBV8PQSFL0,laptop,Dell,XPS 13 9340,Assigned,Fiona Kapoor,Spain,2022-07-03,2025-07-03,1611.0
+AD-2087,PFC8BIVG6ED9,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Sana Brown,United Kingdom,2024-07-12,2027-07-12,1239.0
+AD-2088,R9NTAXCW8,phone,Samsung,Galaxy S24,Spare,,Germany,2021-09-20,2023-09-20,772.0
+AD-2089,5CG0S90WFMXQP,monitor,HP,M27fq,In Use,Wei Nguyen,India,2025-05-06,2028-05-06,268.0
+AD-2090,FYYY00WS6LS,phone,Apple,iPhone SE 3,In Use,Sven Agarwal,India,2023-01-19,2025-01-19,437.0
+AD-2091,MQB59FY7,laptop,Dell,XPS 13 9340,In Use,Aditi Iyer,France,2023-03-11,2026-03-11,1727.0
+AD-2092,R99JVHIA2,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Layla Okafor,United States,2023-03-11,2026-03-11,1497.0
+AD-2093,M1QRIVEE0FR,laptop,Asus,ExpertBook B9,In Use,Sana Clarke,Canada,2024-07-26,2027-07-26,1397.0
+AD-2094,PFX6OC7WH4P,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Bianca Santos,India,2022-07-31,2025-07-31,1104.0
+AD-2095,EC2IEKX,monitor,Dell,U3224KB,In Use,Noor Meyer,United Kingdom,2023-11-22,2026-11-22,1826.0
+AD-2096,5CG26Q0MGXQK,laptop,HP,ProBook 440 G11,Retired,,United States,2022-02-19,2025-02-19,875.0
+AD-2097,C025F0FSXHWSO,laptop,Apple,MacBook Pro 16 M3 Pro,Assigned,Sana Garcia,United Kingdom,2021-04-05,2024-04-05,3123.0
+AD-2098,5CGK1QZG3X30,monitor,HP,M27fq,Retired,,Singapore,2022-03-28,2025-03-28,218.0
+AD-2099,DMPKSCYSMOV,tablet,Apple,iPad Pro 11 M4,In Use,Olivia Moreau,United Kingdom,2026-04-26,2028-04-26,1115.0
+AD-2100,ZYWP5I4MNU3,phone,Motorola,Moto G84,In Use,Uma Rao,United Kingdom,2026-07-19,2028-07-19,290.0
+AD-2101,5CGFMID460MD,laptop,HP,EliteBook 860 G11,In Use,Jasmine Fernandez,Germany,2023-03-19,2026-03-19,1751.0
+AD-2102,ZY9PNPUS1,phone,Motorola,Moto G84,Retired,,Spain,2021-03-02,2023-03-02,236.0
+AD-2103,5BDWKND8,monitor,Dell,P2425H,Retired,,India,2024-09-09,2027-09-09,221.0
+AD-2104,0HFUEO27J,laptop,Microsoft,Surface Laptop 6,Assigned,Luca Murphy,Germany,2024-03-10,2027-03-10,1318.0
+AD-2105,PFMT5YH5XB,laptop,Lenovo,ThinkPad L14 Gen 5,In Stock,,Ireland,2023-12-21,2026-12-21,1054.0
+AD-2106,FODCYDA4RQ,laptop,Apple,MacBook Pro 16 M3 Pro,Assigned,Ivan Rao,Australia,2024-01-07,2027-01-07,2560.0
+AD-2107,M185BRY3Z0EM,laptop,Asus,ExpertBook B9,In Repair,Katya Sousa,United Kingdom,2023-12-20,2026-12-20,1458.0
+AD-2108,EKXCH0JQ2H,laptop,Dell,Latitude 5450,In Use,Emma Lopez,United States,2023-01-09,2026-01-09,1137.0
+AD-2109,F8WL4GEYC2X,phone,Apple,iPhone SE 3,Spare,,Singapore,2023-10-05,2025-10-05,515.0
+AD-2110,ZYQN6Q9HJ6R,phone,Motorola,Moto G84,In Use,Erik Fischer,France,2021-10-31,2023-10-31,293.0
+AD-2111,DMP3W0IWID,tablet,Apple,iPad Air 11 M2,Retired,,Spain,2021-07-23,2023-07-23,646.0
+AD-2112,PF3RUXD5P2BV,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Olivia Schmidt,Canada,2025-01-05,2028-01-05,1643.0
+AD-2113,PFTT3DXEF,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Sana Quinn,United Kingdom,2023-01-10,2026-01-10,1682.0
+AD-2114,5CGMP17NTVEHN,laptop,HP,ProBook 440 G11,In Use,Fiona Shah,Germany,2024-01-01,2027-01-01,979.0
+AD-2115,7BUQVD9T,laptop,Dell,Latitude 5450,In Use,Mateo Sousa,India,2022-08-02,2025-08-02,1626.0
+AD-2116,ZYJT1LYTA,phone,Motorola,Moto G84,In Use,Astrid Garcia,India,2023-01-01,2025-01-01,284.0
+AD-2117,5CGHWYB3QAYZ,laptop,HP,EliteBook 860 G11,Assigned,Pablo Larsen,Singapore,2025-06-23,2028-06-23,2069.0
+AD-2118,DMP85MQTC6,phone,Apple,iPhone 15 Pro,In Stock,,France,2023-12-01,2025-12-01,1140.0
+AD-2119,5CGRFGAHFRYX,laptop,HP,ProBook 440 G11,Retired,,Canada,2021-09-02,2024-09-02,983.0
+AD-2120,5CG0GBS6RDA2,laptop,HP,ProBook 440 G11,In Stock,,United Kingdom,2021-03-21,2024-03-21,1108.0
+AD-2121,FIR8NELS,tablet,Apple,iPad Pro 11 M4,In Stock,,Ireland,2025-11-29,2027-11-29,1098.0
+AD-2122,R9WKK0KAF,phone,Samsung,Galaxy S24,In Stock,,France,2023-11-02,2025-11-02,920.0
+AD-2123,R5FO4BYA5QV,phone,Samsung,Galaxy A35,In Repair,Jasmine Schmidt,Singapore,2025-03-23,2027-03-23,424.0
+AD-2124,ZYD873C8HVV1,phone,Motorola,Moto G84,In Use,Mateo Andersson,Netherlands,2021-04-02,2023-04-02,243.0
+AD-2125,0FP353HWEN,laptop,Microsoft,Surface Laptop 6,In Use,Lina Zhang,Canada,2024-05-23,2027-05-23,1635.0
+AD-2126,ETXTNQ3P05,monitor,BenQ,PD2705Q,In Use,Rosa Schmidt,France,2022-09-26,2025-09-26,538.0
+AD-2127,N0ES5LGMC3J4,laptop,Asus,ExpertBook B9,In Repair,Kofi Khan,United Kingdom,2022-07-29,2025-07-29,1359.0
+AD-2128,DMP9YNTXAIXH3,phone,Apple,iPhone SE 3,Assigned,Deepa Alvarez,Netherlands,2025-07-05,2027-07-05,456.0
+AD-2129,R92DIM0ZSU,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Ben Reddy,Germany,2026-03-24,2029-03-24,936.0
+AD-2130,PFBJV9Z6TFVP,laptop,Lenovo,ThinkPad T16 Gen 3,In Repair,,United Kingdom,2022-02-12,2025-02-12,1313.0
+AD-2131,PF83SVH5IB8,laptop,Lenovo,ThinkPad L14 Gen 5,Retired,,United Kingdom,2021-02-19,2024-02-19,1029.0
+AD-2132,R56SE494W60,phone,Samsung,Galaxy A35,In Use,Fiona Bakker,United States,2024-01-20,2026-01-20,453.0
+AD-2133,YPO6BOT5PJ,laptop,Dell,Latitude 5450,In Use,Liam Tanaka,Germany,2024-06-10,2027-06-10,1219.0
+AD-2134,5CGEOI31ULM,laptop,HP,ProBook 440 G11,In Repair,,United States,2023-03-21,2026-03-21,1017.0
+AD-2135,DMPLGLIDDKQM,laptop,Apple,MacBook Air 15 M3,In Use,Zane Khan,Germany,2021-03-26,2024-03-26,1742.0
+AD-2136,R58I339KOISA,phone,Samsung,Galaxy S24,Spare,,France,2023-10-29,2025-10-29,730.0
+AD-2137,3ANN94VOUH,phone,Google,Pixel 8,In Use,Olivia Fischer,United Kingdom,2026-02-24,2028-02-24,560.0
+AD-2138,C02KQGT1CJOEH,laptop,Apple,MacBook Air 15 M3,In Use,Felix Bakker,United States,2025-07-18,2028-07-18,1850.0
+AD-2139,C02YHGZXMT9,laptop,Apple,MacBook Pro 16 M3 Pro,Assigned,Aarav Andersson,Japan,2022-05-12,2025-05-12,3082.0
+AD-2140,ET13V92YRKQ,monitor,BenQ,PD2705Q,In Use,Arjun Kowalski,Australia,2022-08-25,2025-08-25,507.0
+AD-2141,M13OWQ0G7,laptop,Asus,ExpertBook B9,Assigned,Luca Lopez,Netherlands,2024-05-24,2027-05-24,1457.0
+AD-2142,404N4B89MWA18,monitor,LG,27UP850N,Assigned,Sven Thomas,United States,2026-07-08,2029-07-08,531.0
+AD-2143,M1G88Y3MEQ,laptop,Asus,ExpertBook B9,In Repair,Elena Bianchi,United Kingdom,2023-10-27,2026-10-27,1625.0
+AD-2144,FETBKERH9GL,tablet,Apple,iPad Pro 11 M4,Assigned,Anna Shah,India,2024-12-28,2026-12-28,915.0
+AD-2145,R943Y8FARJ,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Hana Nakamura,India,2022-09-06,2025-09-06,1194.0
+AD-2146,7RJQLFMO,laptop,Dell,XPS 13 9340,In Use,Omar Mehta,Australia,2021-10-07,2024-10-07,1624.0
+AD-2147,404NND2TAPHR,monitor,LG,27UP850N,In Use,Amelia Vega,United Kingdom,2026-02-05,2029-02-05,465.0
+AD-2148,5CGB7PNFW4EQ,laptop,HP,EliteBook 860 G11,In Stock,,United Kingdom,2024-04-26,2027-04-26,1761.0
+AD-2149,R9TKG1C9V8P,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Aarav Banerjee,France,2025-10-24,2028-10-24,1664.0
+AD-2150,R9X4VL3QSB,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Layla Gupta,Germany,2025-02-22,2028-02-22,1554.0
+AD-2151,YP5HLITQN,laptop,Dell,Latitude 5450,In Use,Meera Khan,Germany,2022-10-14,2025-10-14,1262.0
+AD-2152,R93H89SKU95,laptop,Lenovo,ThinkPad L14 Gen 5,Assigned,Meera Bakker,Singapore,2025-10-14,2028-10-14,1217.0
+AD-2153,5CG8R1N1EP,laptop,HP,ProBook 440 G11,Spare,,Germany,2025-07-10,2028-07-10,944.0
+AD-2154,R9HX55C8X0,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Ahmed Andersson,United States,2022-10-30,2025-10-30,1086.0
+AD-2155,5CG4DDSEW2SQP,laptop,HP,EliteBook 860 G11,In Use,Nikhil Bakker,Ireland,2021-03-13,2024-03-13,2069.0
+AD-2156,R9RQYASG4C,phone,Samsung,Galaxy S24,Spare,,Canada,2025-10-04,2027-10-04,756.0
+AD-2157,0FEBPQGXU,laptop,Microsoft,Surface Laptop 6,In Use,Omar Jensen,Canada,2024-04-18,2027-04-18,1353.0
+AD-2158,C02VHIEJGG,laptop,Apple,MacBook Air 15 M3,In Use,Meera Murphy,Germany,2024-03-25,2027-03-25,1547.0
+AD-2159,C027H94A6O7,phone,Apple,iPhone 15 Pro,Retired,,United Kingdom,2021-06-20,2023-06-20,1230.0
+AD-2160,DMP8ET9YWV,laptop,Apple,MacBook Air 15 M3,Retired,,India,2022-02-17,2025-02-17,1478.0
+AD-2161,5CG8SK4UJ5YQ,monitor,HP,M27fq,In Use,Aarav Okafor,United States,2025-12-22,2028-12-22,304.0
+AD-2162,3A6T116XH,phone,Google,Pixel 8,In Use,Andre Kim,India,2023-01-24,2025-01-24,630.0
+AD-2163,M12LX504190,laptop,Asus,ExpertBook B9,Assigned,Uma Kowalski,Spain,2022-10-22,2025-10-22,1437.0
+AD-2164,0HY6SUNK1,laptop,Microsoft,Surface Laptop 6,In Stock,,Ireland,2024-07-18,2027-07-18,1381.0
+AD-2165,5CGKIUF1DZEV,laptop,HP,EliteBook 860 G11,Assigned,Chloe Wagner,Germany,2021-09-28,2024-09-28,1630.0
+AD-2166,PFFMJR0TNAT,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Ibrahim Jensen,India,2026-06-20,2029-06-20,1011.0
+AD-2167,PFNJ90PPXY,laptop,Lenovo,ThinkPad L14 Gen 5,Assigned,Karan Perez,Netherlands,2023-05-31,2026-05-31,1037.0
+AD-2168,FP3RCVMP,tablet,Apple,iPad Pro 11 M4,In Stock,,Ireland,2026-02-26,2028-02-26,920.0
+AD-2169,DMP3SK5427T5U,phone,Apple,iPhone 15 Pro,In Use,Julia Hughes,Singapore,2024-04-20,2026-04-20,1009.0
+AD-2170,0H8BKFZOFG,laptop,Microsoft,Surface Laptop 6,Retired,,United Kingdom,2021-08-18,2024-08-18,1574.0
+AD-2171,R96M5M2D7Y,phone,Samsung,Galaxy S24,In Use,Ananya Bakker,India,2024-07-18,2026-07-18,990.0
+AD-2172,ET4FR0SZJ,monitor,BenQ,PD2705Q,In Repair,,Germany,2025-09-03,2028-09-03,386.0
+AD-2173,C02V1C0EFDVG1,phone,Apple,iPhone 15 Pro,In Use,Layla Yadav,United States,2025-09-01,2027-09-01,1113.0
+AD-2174,DMPY5491JXI7,laptop,Apple,MacBook Pro 16 M3 Pro,In Repair,Aditi Zhang,France,2022-01-05,2025-01-05,3175.0
+AD-2175,DMPDGAIVWJL,laptop,Apple,MacBook Pro 16 M3 Pro,Retired,,Germany,2022-01-24,2025-01-24,2620.0
+AD-2176,404NSRX5UU6ADP,monitor,LG,27UP850N,In Use,Isabel Gupta,Ireland,2022-12-16,2025-12-16,393.0
+AD-2177,N06SPN5EHGWU,laptop,Asus,ExpertBook B9,In Use,Ananya Madsen,United States,2026-07-16,2029-07-16,1735.0
+AD-2178,ETXYLSU8Q,monitor,BenQ,PD2705Q,Retired,,United States,2022-02-25,2025-02-25,497.0
+AD-2179,R92ZI8ML4W,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Wei Mehta,United Kingdom,2025-02-09,2028-02-09,1883.0
+AD-2180,5CGV374XGAM,laptop,HP,EliteBook 860 G11,In Use,Kabir Patel,India,2024-06-09,2027-06-09,2093.0
+AD-2181,5CG5CBNUBUE82,laptop,HP,EliteBook 860 G11,In Use,Wei Singh,Australia,2026-11-21,2029-11-21,1653.0
+AD-2182,R9JC1BEVCSG,phone,Samsung,Galaxy A35,In Stock,,United States,2024-02-22,2026-02-22,441.0
+AD-2183,0FJDT4MTWP2L,laptop,Microsoft,Surface Laptop 6,In Use,Yusuf Wagner,United States,2024-01-29,2027-01-29,1337.0
+AD-2184,7NJLZMUH,laptop,Dell,Latitude 5450,In Stock,,United Kingdom,2021-05-05,2024-05-05,1372.0
+AD-2185,DMP7F2B354WWK,laptop,Apple,MacBook Pro 16 M3 Pro,Assigned,Luca Yadav,Germany,2021-05-27,2024-05-27,2904.0
+AD-2186,FFXM0FA65,laptop,Dell,XPS 13 9340,In Use,Elena Perez,India,2022-10-16,2025-10-16,1385.0
+AD-2187,5CGLMEB37C9HO,laptop,HP,ProBook 440 G11,In Repair,,Germany,2023-01-15,2026-01-15,1008.0
+AD-2188,2F4Q1VWQH,monitor,Dell,U3224KB,Retired,,Canada,2022-04-06,2025-04-06,1475.0
+AD-2189,C027LT0OOW,laptop,Apple,MacBook Air 15 M3,In Use,Zane Walsh,Germany,2024-07-11,2027-07-11,1518.0
+AD-2190,IXGM9QM3E,laptop,Dell,XPS 13 9340,Retired,,United Kingdom,2021-09-27,2024-09-27,1782.0
+AD-2191,M191ZE6DTV5M,laptop,Asus,ExpertBook B9,Spare,,Singapore,2022-07-07,2025-07-07,1637.0
+AD-2192,0H8FTAD24B,laptop,Microsoft,Surface Laptop 6,In Use,Chloe Dubois,Australia,2026-03-28,2029-03-28,1294.0
+AD-2193,5CG861U07ZDP,laptop,HP,EliteBook 860 G11,In Use,Ben Bakker,India,2026-05-10,2029-05-10,1899.0
+AD-2194,ZY85KSA3NV,phone,Motorola,Moto G84,Spare,,United Kingdom,2024-05-13,2026-05-13,292.0
+AD-2195,PFVCM70FOKT,laptop,Lenovo,ThinkPad L14 Gen 5,Retired,,United States,2022-01-24,2025-01-24,1034.0
+AD-2196,R9O82PVE2P,laptop,Lenovo,ThinkPad L14 Gen 5,Assigned,Lina Iyer,United Kingdom,2022-12-24,2025-12-24,1296.0
+AD-2197,PFZUXPEQYHA,laptop,Lenovo,ThinkPad T16 Gen 3,Retired,,United Kingdom,2021-01-18,2024-01-18,1483.0
+AD-2198,ZYF5RZ75E,phone,Motorola,Moto G84,Retired,,United States,2021-02-15,2023-02-15,247.0
+AD-2199,1BREXAW6I,phone,Google,Pixel 8,In Use,Carlos Moreau,Germany,2024-01-11,2026-01-11,689.0
+AD-2200,R92V7MMZP0G,phone,Samsung,Galaxy S24,In Use,Nadia Tanaka,Germany,2023-07-21,2025-07-21,772.0
+AD-2201,DMPU4TA6KA,phone,Apple,iPhone SE 3,Retired,,Brazil,2021-07-08,2023-07-08,440.0
+AD-2202,0HIN3H33T,laptop,Microsoft,Surface Laptop 6,In Use,Yara Iyer,Japan,2024-06-30,2027-06-30,1880.0
+AD-2203,5CG5U1D7HW46G,laptop,HP,ProBook 440 G11,In Use,Lars Becker,Germany,2023-05-15,2026-05-15,973.0
+AD-2204,R9Q2Z1DKY,tablet,Samsung,Galaxy Tab S9 FE,In Use,Mateo Thomas,Germany,2024-04-27,2026-04-27,400.0
+AD-2205,R9ZYOFNX5F,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Jana Agarwal,Netherlands,2026-06-04,2029-06-04,861.0
+AD-2206,0FJMYKYWD,laptop,Microsoft,Surface Laptop 6,In Use,Aarav Hughes,Japan,2026-10-21,2029-10-21,1640.0
+AD-2207,F4V2JCYNLW,phone,Apple,iPhone SE 3,In Stock,,India,2026-08-11,2028-08-11,533.0
+AD-2208,ETAX20KA5,monitor,BenQ,PD2705Q,In Use,Tara Iyer,United States,2023-04-17,2026-04-17,387.0
+AD-2209,R9JOBCCHIG44,laptop,Lenovo,ThinkPad L14 Gen 5,Retired,,United States,2021-11-22,2024-11-22,961.0
+AD-2210,PF9XFPIPGOKI,laptop,Lenovo,ThinkPad T16 Gen 3,Retired,,Germany,2021-05-13,2024-05-13,1383.0
+AD-2211,ZBP2TN94N0,laptop,Dell,Latitude 5450,Retired,,Canada,2021-05-20,2024-05-20,1367.0
+AD-2212,R5YVZAPGKB,phone,Samsung,Galaxy S24,In Use,Leo Khan,United States,2023-06-30,2025-06-30,865.0
+AD-2213,C02YKKKVUM3Q0,laptop,Apple,MacBook Pro 16 M3 Pro,In Stock,,India,2021-01-26,2024-01-26,2825.0
+AD-2214,5CGOZ4EJSY,laptop,HP,ProBook 440 G11,In Stock,,United Kingdom,2023-03-05,2026-03-05,957.0
+AD-2215,ZYXQPOSYM6,phone,Motorola,Moto G84,In Use,Luca Quinn,India,2024-08-28,2026-08-28,228.0
+AD-2216,IQXSTD2KJS,laptop,Dell,XPS 13 9340,In Repair,,Singapore,2022-08-29,2025-08-29,1793.0
+AD-2217,R5RX8HYQFIBW,phone,Samsung,Galaxy A35,In Use,Julia Walsh,United States,2023-09-09,2025-09-09,361.0
+AD-2218,R5YTXH95O,phone,Samsung,Galaxy A35,In Stock,,Australia,2023-05-21,2025-05-21,428.0
+AD-2219,FZ8AJW6P0Z,phone,Apple,iPhone SE 3,In Use,Priya Larsen,Canada,2025-11-24,2027-11-24,611.0
+AD-2220,R5UABVDGM,monitor,Samsung,ViewFinity S8,In Stock,,Japan,2026-08-10,2029-08-10,426.0
+AD-2221,1BF9PPYR8VJ,phone,Google,Pixel 8,In Use,Chloe Bianchi,United Kingdom,2024-05-27,2026-05-27,644.0
+AD-2222,0FH54G4YR4,tablet,Microsoft,Surface Pro 10,In Use,Noor Khan,India,2023-02-19,2025-02-19,1043.0
+AD-2223,PFUR28CB6E,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Layla Bianchi,Singapore,2026-08-02,2029-08-02,1688.0
+AD-2224,FUCNWZ6DSC,laptop,Apple,MacBook Air 15 M3,In Repair,,France,2022-09-24,2025-09-24,1472.0
+AD-2225,C02NF2RW2I,laptop,Apple,MacBook Air 15 M3,Assigned,Lina Sousa,Singapore,2026-07-13,2029-07-13,1769.0
+AD-2226,R98JRJIR3BA,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Deepa Murphy,United Kingdom,2025-04-14,2028-04-14,1268.0
+AD-2227,C029PHNA4HUPH,laptop,Apple,MacBook Pro 16 M3 Pro,In Use,Jonas Banerjee,Spain,2024-12-16,2027-12-16,2597.0
+AD-2228,DMPMYUSQ2L,laptop,Apple,MacBook Pro 16 M3 Pro,In Use,Sara Singh,United Kingdom,2026-10-31,2029-10-31,3025.0
+AD-2229,R9NBKN15NZ,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Jack Yadav,Germany,2026-01-07,2029-01-07,1581.0
+AD-2230,DMPT3LTT8NNA,tablet,Apple,iPad Pro 11 M4,In Use,Noor Olsen,Germany,2024-06-15,2026-06-15,1143.0
+AD-2231,5CG1IYN36M1I,laptop,HP,EliteBook 860 G11,Retired,,India,2021-10-09,2024-10-09,1977.0
+AD-2232,R9LX8QXWYK79,tablet,Samsung,Galaxy Tab S9 FE,In Use,Diego Silva,France,2024-07-12,2026-07-12,461.0
+AD-2233,DMP7Z68CQI,laptop,Apple,MacBook Pro 16 M3 Pro,In Use,Tara Vega,United Kingdom,2022-10-30,2025-10-30,3031.0
+AD-2234,HVVSWBBW,laptop,Dell,XPS 13 9340,In Use,Maya Quinn,India,2025-11-01,2028-11-01,1462.0
+AD-2235,0HE042SN96MY,tablet,Microsoft,Surface Pro 10,Spare,,Canada,2021-10-16,2023-10-16,1086.0
+AD-2236,F3D4Y8EL,tablet,Apple,iPad Pro 11 M4,Assigned,Aisha Rao,United States,2021-12-22,2023-12-22,1232.0
+AD-2237,DMPFARM87ZJ,laptop,Apple,MacBook Air 15 M3,In Use,Ananya Meyer,Spain,2025-01-27,2028-01-27,1384.0
+AD-2238,PFDOM6F72KB,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Alex Silva,India,2025-09-24,2028-09-24,1132.0
+AD-2239,N03DZDBIVW,laptop,Asus,ExpertBook B9,In Use,Arjun Khan,Germany,2026-02-04,2029-02-04,1724.0
+AD-2240,ZY8QPB9OYZH6,phone,Motorola,Moto G84,Spare,,Spain,2024-03-09,2026-03-09,294.0
+AD-2241,JOJQQGQE8O,laptop,Dell,XPS 13 9340,In Use,Mia Wagner,Germany,2024-12-26,2027-12-26,1838.0
+AD-2242,PFV7V7QHX9V,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Gabriel Hughes,United Kingdom,2022-08-19,2025-08-19,1023.0
+AD-2243,0H4ZPT4O74,laptop,Microsoft,Surface Laptop 6,In Use,Jack Mehta,United Kingdom,2024-11-12,2027-11-12,1499.0
+AD-2244,DMPFUOEIGQ,laptop,Apple,MacBook Air 15 M3,Retired,,United States,2022-05-09,2025-05-09,1578.0
+AD-2245,R97CQ5CG9,phone,Samsung,Galaxy S24,In Stock,,Australia,2026-05-04,2028-05-04,785.0
+AD-2246,R96OMPF4F,laptop,Lenovo,ThinkPad L14 Gen 5,Retired,,Ireland,2021-03-19,2024-03-19,1102.0
+AD-2247,R9R4K8FRZGGV,laptop,Lenovo,ThinkPad L14 Gen 5,Retired,,Netherlands,2021-10-25,2024-10-25,1059.0
+AD-2248,R5U5POV6ISH,phone,Samsung,Galaxy S24,In Use,Rohan Mehta,Brazil,2022-03-31,2024-03-31,931.0
+AD-2249,7J6B42VS,laptop,Dell,XPS 13 9340,Assigned,Leo Becker,United States,2023-05-30,2026-05-30,1454.0
+AD-2250,5CG42HNFX4E,laptop,HP,ProBook 440 G11,In Use,Anders Kowalski,Netherlands,2025-11-06,2028-11-06,996.0
+AD-2251,5CGTWM5OZLC,laptop,HP,EliteBook 860 G11,In Use,Ben Lopez,India,2026-04-25,2029-04-25,2053.0
+AD-2252,F642Y3ZX5,laptop,Apple,MacBook Air 15 M3,In Repair,,Spain,2026-06-28,2029-06-28,1273.0
+AD-2253,ZYZ2T39I0W7,phone,Motorola,Moto G84,In Use,Uma Fischer,United States,2022-03-07,2024-03-07,260.0
+AD-2254,F6IH5A41N,phone,Apple,iPhone 15 Pro,Retired,,India,2021-08-13,2023-08-13,878.0
+AD-2255,5CG5MHFDQ6JWF,laptop,HP,ProBook 440 G11,In Use,Nadia Murphy,Singapore,2026-04-15,2029-04-15,844.0
+AD-2256,R9INADPNO6J,laptop,Lenovo,ThinkPad L14 Gen 5,In Repair,Noor Hansen,Canada,2022-05-31,2025-05-31,896.0
+AD-2257,M15NBMI2T21H,laptop,Asus,ExpertBook B9,In Use,Fiona Iyer,Canada,2026-04-13,2029-04-13,1716.0
+AD-2258,R9IOKMVJR8YQ,phone,Samsung,Galaxy A35,Assigned,Victor Rao,France,2024-06-28,2026-06-28,411.0
+AD-2259,7VWXNWG15,laptop,Dell,XPS 13 9340,In Use,Lina Chen,United States,2022-03-13,2025-03-13,1531.0
+AD-2260,FMEE4WECLU,laptop,Apple,MacBook Pro 16 M3 Pro,In Stock,,Singapore,2023-10-25,2026-10-25,2803.0
+AD-2261,R9G4CJIZI,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Leo Murphy,Singapore,2023-04-13,2026-04-13,1247.0
+AD-2262,ET0LKP3GTW1M,monitor,BenQ,PD2705Q,In Stock,,India,2024-04-03,2027-04-03,381.0
+AD-2263,R5CA986AWHXF,phone,Samsung,Galaxy A35,In Repair,,France,2023-06-08,2025-06-08,342.0
+AD-2264,ZYYCC3WJEIKS,phone,Motorola,Moto G84,Retired,,Netherlands,2021-10-20,2023-10-20,201.0
+AD-2265,PF2Q0BCM1ER,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Pablo Patel,India,2024-02-22,2027-02-22,1295.0
+AD-2266,DMPNH3D5N9RG0,laptop,Apple,MacBook Air 15 M3,In Use,Tara Bianchi,Spain,2022-09-08,2025-09-08,1364.0
+AD-2267,C02DYMGQPVR,laptop,Apple,MacBook Air 15 M3,In Stock,,Germany,2026-03-04,2029-03-04,1631.0
+AD-2268,404NHKEZS2W,monitor,LG,27UP850N,In Use,Zoe Nakamura,India,2026-03-29,2029-03-29,473.0
+AD-2269,ZY2JRFIKQ53Y,phone,Motorola,Moto G84,In Use,Mia Kowalski,Singapore,2023-02-07,2025-02-07,323.0
+AD-2270,A379WJ4,laptop,Dell,XPS 13 9340,In Stock,,Germany,2024-06-07,2027-06-07,1547.0
+AD-2271,ETFO9KCOBSW8,monitor,BenQ,PD2705Q,Retired,,India,2021-09-01,2024-09-01,465.0
+AD-2272,PFPV7O9S3S,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Amelia Eriksen,France,2023-09-24,2026-09-24,1371.0
+AD-2273,5CGYZXZWGILE,laptop,HP,ProBook 440 G11,Retired,,United Kingdom,2022-03-29,2025-03-29,954.0
+AD-2274,7C4TSS6IDCT,laptop,Dell,Latitude 5450,In Stock,,United Kingdom,2023-09-20,2026-09-20,1294.0
+AD-2275,DMPETQQMSFZ,tablet,Apple,iPad Pro 11 M4,Assigned,Ahmed Rossi,Singapore,2024-08-04,2026-08-04,1112.0
+AD-2276,FM01ZREPP14,laptop,Apple,MacBook Pro 16 M3 Pro,In Use,Carlos Clarke,Spain,2024-02-25,2027-02-25,2574.0
+AD-2277,1BS7FYPV56,phone,Google,Pixel 8,In Use,Felix Yadav,India,2025-09-15,2027-09-15,691.0
+AD-2278,C024GFMWF86,laptop,Apple,MacBook Air 15 M3,In Stock,,India,2024-03-17,2027-03-17,1256.0
+AD-2279,PFBEKSXMB,laptop,Lenovo,ThinkPad T16 Gen 3,In Repair,,France,2024-03-30,2027-03-30,1247.0
+AD-2280,RPVXVLC2,laptop,Dell,Latitude 5450,In Use,Jonas Clarke,India,2024-11-20,2027-11-20,1445.0
+AD-2281,2LKXGEZ0,laptop,Dell,XPS 13 9340,In Use,Layla Schmidt,United States,2025-11-15,2028-11-15,1831.0
+AD-2282,0H8KF4VACJ6,tablet,Microsoft,Surface Pro 10,Assigned,Meera Reddy,India,2021-01-04,2023-01-04,1179.0
+AD-2283,C02M71JM316,tablet,Apple,iPad Pro 11 M4,In Use,Ahmed Murphy,United States,2024-09-22,2026-09-22,1202.0
+AD-2284,R966ETEOLAW,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Mia Bakker,India,2024-05-12,2027-05-12,1617.0
+AD-2285,404NO3OBT9PB9T,monitor,LG,27UP850N,In Use,Leo Thomas,United States,2023-07-19,2026-07-19,477.0
+AD-2286,MX91ZUT06,laptop,Dell,XPS 13 9340,In Use,Hannah Agarwal,Germany,2024-09-03,2027-09-03,1599.0
+AD-2287,DMPVE9JD1VT,laptop,Apple,MacBook Air 15 M3,In Use,Diego Mehta,India,2025-12-02,2028-12-02,1319.0
+AD-2288,M1VPE6MIZAK,laptop,Asus,ExpertBook B9,In Use,Isabel Bianchi,United States,2024-10-13,2027-10-13,1572.0
+AD-2289,VC7J1OT,laptop,Dell,Latitude 5450,Spare,,India,2021-12-31,2024-12-31,1265.0
+AD-2290,0FRAC9ZIC,laptop,Microsoft,Surface Laptop 6,In Use,Amelia Meyer,India,2024-04-28,2027-04-28,1358.0
+AD-2291,5CG4S8DIK1,laptop,HP,ProBook 440 G11,Retired,,United States,2020-12-29,2023-12-29,1227.0
+AD-2292,R9DJ9VZTO,laptop,Lenovo,ThinkPad T16 Gen 3,In Stock,,Netherlands,2025-10-29,2028-10-29,1696.0
+AD-2293,5CGD7RU0YTEU,laptop,HP,ProBook 440 G11,In Stock,,Canada,2021-10-27,2024-10-27,1131.0
+AD-2294,R5ZUA3ALGD2,phone,Samsung,Galaxy A35,In Use,Ananya Brown,Germany,2026-02-23,2028-02-23,343.0
+AD-2295,PFP2J6DQK,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Amelia Rao,United States,2025-05-17,2028-05-17,1475.0
+AD-2296,5CG9YYCROW,monitor,HP,M27fq,In Use,Astrid Nguyen,Singapore,2026-10-22,2029-10-22,276.0
+AD-2297,R9UO5I5F0HU9,tablet,Samsung,Galaxy Tab S9 FE,In Repair,,United States,2026-09-08,2028-09-08,513.0
+AD-2298,FO55YWBXW9T,laptop,Apple,MacBook Pro 16 M3 Pro,In Repair,,France,2025-07-13,2028-07-13,2388.0
+AD-2299,M1BRSCK0F497,laptop,Asus,ExpertBook B9,In Use,Emma Mehta,United States,2025-11-28,2028-11-28,1420.0
+AD-2300,5CGDQWMOR41UI,laptop,HP,EliteBook 860 G11,In Use,Gabriel Agarwal,Japan,2026-02-26,2029-02-26,1870.0
+AD-2301,FH17L9OIV,tablet,Apple,iPad Air 11 M2,In Use,Diego Jensen,India,2024-07-13,2026-07-13,690.0
+AD-2302,DMPZEF3L6E,tablet,Apple,iPad Air 11 M2,Retired,,United States,2022-04-16,2024-04-16,733.0
+AD-2303,R5J6T09MB22P,phone,Samsung,Galaxy A35,In Use,Alex Singh,United Kingdom,2022-08-03,2024-08-03,410.0
+AD-2304,1BHJWHMBW9L8,phone,Google,Pixel 8,Assigned,Maya Dubois,France,2024-08-10,2026-08-10,605.0
+AD-2305,FLTZ0NKU8G,laptop,Apple,MacBook Pro 16 M3 Pro,In Repair,,Germany,2022-07-13,2025-07-13,2447.0
+AD-2306,N0W0GR85U8H,laptop,Asus,ExpertBook B9,In Use,Farah Fernandez,United Kingdom,2025-11-07,2028-11-07,1284.0
+AD-2307,5CG7ZP9HW1,laptop,HP,ProBook 440 G11,In Use,Ivan Brown,United States,2022-09-29,2025-09-29,1157.0
+AD-2308,5CG2Q3BYUX,laptop,HP,EliteBook 860 G11,Retired,,Germany,2021-04-01,2024-04-01,1910.0
+AD-2309,C02FGNGPFY,laptop,Apple,MacBook Pro 16 M3 Pro,In Stock,,United States,2026-05-13,2029-05-13,2748.0
+AD-2310,R92XMV3JFO,tablet,Samsung,Galaxy Tab S9 FE,Assigned,Layla Iyer,Japan,2024-05-14,2026-05-14,378.0
+AD-2311,DMPC4HF1IRO,laptop,Apple,MacBook Air 15 M3,Spare,,Ireland,2024-08-06,2027-08-06,1538.0
+AD-2312,PF04877Z4,laptop,Lenovo,ThinkPad T16 Gen 3,Retired,,United States,2022-02-27,2025-02-27,1425.0
+AD-2313,79YTA90MM,laptop,Dell,Latitude 5450,Retired,,United States,2022-02-10,2025-02-10,1574.0
+AD-2314,DVORKRI2,laptop,Dell,Latitude 5450,In Use,Liam Madsen,Singapore,2024-08-30,2027-08-30,1554.0
+AD-2315,R9DM0E42M3V,monitor,Samsung,ViewFinity S8,In Use,Leo Perez,Sweden,2025-11-26,2028-11-26,436.0
+AD-2316,R9NQQIE5QBG,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Deepa Singh,Canada,2024-04-23,2027-04-23,1808.0
+AD-2317,DZHG2M5,laptop,Dell,Latitude 5450,In Use,Anna Murphy,United Kingdom,2024-12-01,2027-12-01,1689.0
+AD-2318,PFZPWWJJ1C,tablet,Lenovo,Tab P12,In Use,Sara Thomas,Canada,2022-11-03,2024-11-03,428.0
+AD-2319,DMPU5J9FPAH,phone,Apple,iPhone 15 Pro,Spare,,Germany,2021-01-15,2023-01-15,1204.0
+AD-2320,VXG9J647,laptop,Dell,XPS 13 9340,In Use,Liam Perez,India,2022-10-16,2025-10-16,1853.0
+AD-2321,5CG1JZEN9S,monitor,HP,M27fq,Spare,,India,2021-08-22,2024-08-22,318.0
+AD-2322,0HCDBWB3QWG9,laptop,Microsoft,Surface Laptop 6,Retired,,United Kingdom,2021-07-29,2024-07-29,1418.0
+AD-2323,404N29MTCDW,monitor,LG,27UP850N,In Use,Deepa Eriksen,Netherlands,2023-11-18,2026-11-18,387.0
+AD-2324,ZY7LJ5O4SQU,phone,Motorola,Moto G84,In Use,Mateo Santos,Germany,2024-06-17,2026-06-17,219.0
+AD-2325,C02WGMFTDA7,tablet,Apple,iPad Pro 11 M4,In Use,Aarav Patel,Singapore,2024-12-03,2026-12-03,1038.0
+AD-2326,QRS0IDD,monitor,Dell,U3224KB,In Use,Meera Singh,Germany,2026-10-11,2029-10-11,1807.0
+AD-2327,R91Q5B1SOJA,phone,Samsung,Galaxy A35,In Use,Daniel Eriksen,Germany,2026-03-18,2028-03-18,367.0
+AD-2328,PFH4ZQT1QX,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Noor Tanaka,India,2025-08-10,2028-08-10,992.0
+AD-2329,PFMKR6SQQ2,tablet,Lenovo,Tab P12,Retired,,United Kingdom,2021-02-25,2023-02-25,398.0
+AD-2330,R916SB65B5,laptop,Lenovo,ThinkPad L14 Gen 5,Spare,,Singapore,2025-01-29,2028-01-29,1021.0
+AD-2331,C02QET945K,phone,Apple,iPhone SE 3,Assigned,Sara Meyer,India,2022-06-16,2024-06-16,500.0
+AD-2332,F4HFYKBUTG,phone,Apple,iPhone SE 3,Retired,,Germany,2021-02-16,2023-02-16,593.0
+AD-2333,5CG6TZ2C0DYDX,laptop,HP,EliteBook 860 G11,In Stock,,Germany,2022-09-27,2025-09-27,2036.0
+AD-2334,1BMBQ8QCY,phone,Google,Pixel 8,In Stock,,Germany,2024-04-13,2026-04-13,593.0
+AD-2335,5CGWPK5I93,laptop,HP,ProBook 440 G11,In Use,Maya Kim,Germany,2025-08-11,2028-08-11,1217.0
+AD-2336,DMPQ0QYVS9,laptop,Apple,MacBook Air 15 M3,In Use,Layla Kowalski,United States,2024-08-04,2027-08-04,1585.0
+AD-2337,DMPJ27Y86SW,laptop,Apple,MacBook Pro 16 M3 Pro,In Use,Fiona Khan,United States,2022-07-25,2025-07-25,3170.0
+AD-2338,R9UL46G460S,phone,Samsung,Galaxy S24,In Use,Hugo Fernandez,Germany,2025-04-24,2027-04-24,931.0
+AD-2339,M11I93EOK,laptop,Asus,ExpertBook B9,In Use,Jasmine Nakamura,Netherlands,2024-01-15,2027-01-15,1277.0
+AD-2340,PFNPS8IOW,laptop,Lenovo,ThinkPad L14 Gen 5,In Repair,Ivan Shah,Spain,2026-03-13,2029-03-13,1103.0
+AD-2341,N0NKI4H9GMP,laptop,Asus,ExpertBook B9,Retired,,Australia,2021-06-01,2024-06-01,1600.0
+AD-2342,FA4OXY0POP,tablet,Apple,iPad Air 11 M2,In Use,Aditi Brown,Netherlands,2025-03-16,2027-03-16,710.0
+AD-2343,0FY22V00N,laptop,Microsoft,Surface Laptop 6,In Use,Lina Santos,United States,2025-10-05,2028-10-05,1688.0
+AD-2344,R5IJ6YXHERA,monitor,Samsung,ViewFinity S8,In Use,Ben Fischer,Canada,2024-01-30,2027-01-30,466.0
+AD-2345,5CGQDUG4BZT9,laptop,HP,ProBook 440 G11,Retired,,United Kingdom,2020-12-08,2023-12-08,795.0
+AD-2346,PF7FTNWSYC4,laptop,Lenovo,ThinkPad T16 Gen 3,Assigned,Nikhil Yadav,Japan,2022-01-07,2025-01-07,1750.0
+AD-2347,C021RRVTL8ZC4,laptop,Apple,MacBook Air 15 M3,In Use,Anna Kapoor,India,2025-01-12,2028-01-12,1380.0
+AD-2348,PFC98HSN2DW,laptop,Lenovo,ThinkPad L14 Gen 5,Retired,,United Kingdom,2022-01-27,2025-01-27,1248.0
+AD-2349,DMPXXQW5BWFEC,laptop,Apple,MacBook Pro 16 M3 Pro,In Use,Rosa Agarwal,United States,2026-04-15,2029-04-15,2466.0
+AD-2350,JB6FLADI,laptop,Dell,XPS 13 9340,In Use,Mia Walsh,India,2022-11-11,2025-11-11,1536.0
+AD-2351,R9BO2YYZR,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Aisha Petrov,India,2022-07-13,2025-07-13,1857.0
+AD-2352,1BAU51P4LW,phone,Google,Pixel 8,In Use,Kofi Garcia,India,2024-11-02,2026-11-02,599.0
+AD-2353,5CG9A1MQW5C,laptop,HP,ProBook 440 G11,In Stock,,France,2024-06-19,2027-06-19,987.0
+AD-2354,ZYE0BU9Z7NH,phone,Motorola,Moto G84,Retired,,United Kingdom,2023-04-09,2025-04-09,246.0
+AD-2355,R9V5HCMP00QG,laptop,Lenovo,ThinkPad L14 Gen 5,In Stock,,India,2022-01-11,2025-01-11,1113.0
+AD-2356,DMP3NQ8P6UEK7,phone,Apple,iPhone SE 3,In Repair,,United States,2026-02-26,2028-02-26,604.0
+AD-2357,5CG8BYG2Z1Z5V,laptop,HP,EliteBook 860 G11,In Use,Anna Walsh,Australia,2024-11-18,2027-11-18,1458.0
+AD-2358,M1Z2XC9GC,laptop,Asus,ExpertBook B9,Retired,,United States,2021-09-26,2024-09-26,1425.0
+AD-2359,5CGZVWVTEUG,laptop,HP,ProBook 440 G11,In Use,Karan Walsh,Netherlands,2024-10-10,2027-10-10,999.0
+AD-2360,R9KMBSAF07,phone,Samsung,Galaxy A35,In Repair,,Germany,2026-06-04,2028-06-04,373.0
+AD-2361,R541FRFUML,phone,Samsung,Galaxy A35,Assigned,Lina Wagner,United States,2024-06-03,2026-06-03,362.0
+AD-2362,9G5A0PWDXF,laptop,Dell,XPS 13 9340,Retired,,India,2021-01-09,2024-01-09,1703.0
+AD-2363,5CGORY41NK,laptop,HP,EliteBook 860 G11,In Stock,,United States,2026-07-30,2029-07-30,1397.0
+AD-2364,R9Y66EVTNU1D,phone,Samsung,Galaxy S24,Retired,,United Kingdom,2021-07-17,2023-07-17,710.0
+AD-2365,5CG48NQA3Q4,laptop,HP,ProBook 440 G11,In Repair,Erik Bakker,Sweden,2026-04-23,2029-04-23,841.0
+AD-2366,X7IQGII,laptop,Dell,XPS 13 9340,In Stock,,Canada,2022-11-22,2025-11-22,1691.0
+AD-2367,5CGH930WP8RL4,laptop,HP,EliteBook 860 G11,Spare,,United Kingdom,2024-07-05,2027-07-05,1508.0
+AD-2368,ETSMPSUOUP1,monitor,BenQ,PD2705Q,Assigned,Nadia Lopez,India,2024-08-08,2027-08-08,486.0
+AD-2369,M1WIG7HXOQWM,laptop,Asus,ExpertBook B9,In Use,Victor Becker,United Kingdom,2026-08-07,2029-08-07,1285.0
+AD-2370,R9HEO3DDHQY,phone,Samsung,Galaxy A35,In Use,Aisha Bakker,Netherlands,2025-07-28,2027-07-28,437.0
+AD-2371,M106ISDOSVZF,laptop,Asus,ExpertBook B9,In Use,Kofi Moreau,United Kingdom,2026-03-19,2029-03-19,1648.0
+AD-2372,5CGIZ3M16ZM8,laptop,HP,ProBook 440 G11,In Repair,,United States,2023-10-11,2026-10-11,960.0
+AD-2373,0H8QMSTFN,laptop,Microsoft,Surface Laptop 6,In Use,Sara Rossi,Canada,2023-04-24,2026-04-24,1266.0
+AD-2374,3A94RILISEZ,phone,Google,Pixel 8,Retired,,Singapore,2021-02-27,2023-02-27,572.0
+AD-2375,XWN3Q5H,laptop,Dell,Latitude 5450,In Use,Isabel Okafor,India,2026-05-10,2029-05-10,1315.0
+AD-2376,KVYDV1W,laptop,Dell,XPS 13 9340,Assigned,Jack Vega,United States,2024-05-18,2027-05-18,1636.0
+AD-2377,5CGJ0PYV61Y,laptop,HP,EliteBook 860 G11,Spare,,Singapore,2022-05-28,2025-05-28,2137.0
+AD-2378,PFV8G3UEHW,laptop,Lenovo,ThinkPad T16 Gen 3,In Repair,Katya Becker,India,2024-03-27,2027-03-27,1703.0
+AD-2379,5CGS0LM0XV,laptop,HP,ProBook 440 G11,Assigned,Mateo Chen,India,2021-09-29,2024-09-29,1148.0
+AD-2380,DMPY6IR6SMB,phone,Apple,iPhone SE 3,In Use,Lars Garcia,Australia,2022-07-02,2024-07-02,416.0
+AD-2381,R9Q8NPV3T1,laptop,Lenovo,ThinkPad L14 Gen 5,Retired,,India,2022-02-25,2025-02-25,984.0
+AD-2382,3ANLL6OBXJ1,phone,Google,Pixel 8,In Use,Yara Hansen,Canada,2022-10-15,2024-10-15,641.0
+AD-2383,R99VO20DRY,monitor,Samsung,ViewFinity S8,Spare,,United Kingdom,2021-09-19,2024-09-19,556.0
+AD-2384,R910PZ67H,monitor,Samsung,ViewFinity S8,In Use,Sara Bianchi,Ireland,2026-06-11,2029-06-11,531.0
+AD-2385,N03GAM2IA,laptop,Asus,ExpertBook B9,In Use,Maya Okafor,Spain,2025-07-30,2028-07-30,1491.0
+AD-2386,M1UVNQVKF1H,laptop,Asus,ExpertBook B9,In Stock,,India,2021-04-25,2024-04-25,1577.0
+AD-2387,R9U6ZMVQL,laptop,Lenovo,ThinkPad L14 Gen 5,Assigned,Olivia Rossi,Singapore,2025-12-09,2028-12-09,961.0
+AD-2388,7FBIE57EXP,monitor,Dell,P2425H,In Use,Deepa Becker,Germany,2022-06-01,2025-06-01,209.0
+AD-2389,C02V2RZGVMI,tablet,Apple,iPad Air 11 M2,In Use,Ivan Santos,India,2023-03-09,2025-03-09,685.0
+AD-2390,C02UP9U0H0V,phone,Apple,iPhone 15 Pro,In Stock,,United States,2026-05-15,2028-05-15,969.0
+AD-2391,VUJXCQH5,laptop,Dell,XPS 13 9340,Spare,,Brazil,2023-07-18,2026-07-18,1778.0
+AD-2392,R9OPEXE1ROH,phone,Samsung,Galaxy S24,In Use,Kofi Murphy,Canada,2023-01-09,2025-01-09,940.0
+AD-2393,C029HHL30X4UZ,laptop,Apple,MacBook Pro 16 M3 Pro,In Repair,,Germany,2021-01-30,2024-01-30,2626.0
+AD-2394,FUW4EZVFL,laptop,Apple,MacBook Air 15 M3,In Use,Erik Rao,Singapore,2024-08-08,2027-08-08,1468.0
+AD-2395,R5XXEIR4H,phone,Samsung,Galaxy S24,Retired,,Singapore,2024-03-22,2026-03-22,920.0
+AD-2396,0FFO56XB6Y,tablet,Microsoft,Surface Pro 10,In Use,Bianca Bianchi,Germany,2023-12-22,2025-12-22,1119.0
+AD-2397,M14D813HKHK,laptop,Asus,ExpertBook B9,Assigned,Jack Quinn,Singapore,2025-12-10,2028-12-10,1615.0
+AD-2398,DMPS7VRBHX,phone,Apple,iPhone 15 Pro,In Use,Lina Yadav,France,2024-05-22,2026-05-22,956.0
+AD-2399,5CG6KJO3TRPGB,laptop,HP,ProBook 440 G11,In Use,Sana Nakamura,United States,2023-06-08,2026-06-08,859.0
+AD-2400,R9X0KP4DLXAJ,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Zane Clarke,United Kingdom,2023-07-12,2026-07-12,1237.0
+AD-2401,R95OCBH5425J,laptop,Lenovo,ThinkPad T16 Gen 3,Spare,,Canada,2024-12-20,2027-12-20,1678.0
+AD-2402,3ABX5UB6H5NC,phone,Google,Pixel 8,In Use,Lars Nakamura,India,2023-08-02,2025-08-02,695.0
+AD-2403,5CG3RJXCKSG,laptop,HP,EliteBook 860 G11,Retired,,Spain,2021-11-27,2024-11-27,1960.0
+AD-2404,GZ4D3UULC,laptop,Dell,XPS 13 9340,In Stock,,United Kingdom,2023-07-30,2026-07-30,1815.0
+AD-2405,5CGK1BTOCT6IJ,laptop,HP,EliteBook 860 G11,In Use,Ben Kowalski,Australia,2026-07-30,2029-07-30,1574.0
+AD-2406,N0FZ7VLU4,laptop,Asus,ExpertBook B9,In Use,Jasmine Dubois,France,2023-01-16,2026-01-16,1451.0
+AD-2407,N0X7WJR3XA5,laptop,Asus,ExpertBook B9,Retired,,France,2021-02-17,2024-02-17,1702.0
+AD-2408,0HFQIQ4EEUG,laptop,Microsoft,Surface Laptop 6,In Use,Sven Rao,United States,2024-10-20,2027-10-20,1601.0
+AD-2409,DMPN8EURMZEMG,tablet,Apple,iPad Pro 11 M4,In Use,Andre Hansen,United States,2024-06-06,2026-06-06,1100.0
+AD-2410,3AR5VJXDYTU,phone,Google,Pixel 8,In Use,Oliver Lopez,United States,2023-08-13,2025-08-13,584.0
+AD-2411,PFUO2SZGYL1P,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Zane Banerjee,Ireland,2023-12-07,2026-12-07,1682.0
+AD-2412,WM25S8I,laptop,Dell,XPS 13 9340,In Use,Leo Tanaka,United Kingdom,2023-05-15,2026-05-15,1545.0
+AD-2413,DMPH0BFXORK,laptop,Apple,MacBook Pro 16 M3 Pro,Retired,,France,2021-08-02,2024-08-02,3023.0
+AD-2414,R9PVPNVY3SV,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Rosa Kapoor,Germany,2024-05-21,2027-05-21,1002.0
+AD-2415,5CGBKZDPEKZH,monitor,HP,M27fq,Spare,,Netherlands,2022-03-13,2025-03-13,220.0
+AD-2416,F9EPVIV5MJR,laptop,Apple,MacBook Air 15 M3,In Use,Lina Khan,India,2025-11-26,2028-11-26,1540.0
+AD-2417,R9QCWPWLZ5,laptop,Lenovo,ThinkPad L14 Gen 5,Retired,,France,2021-04-03,2024-04-03,1168.0
+AD-2418,R5CNGHRBHTK,phone,Samsung,Galaxy A35,Assigned,Carlos Okafor,Ireland,2026-10-25,2028-10-25,426.0
+AD-2419,1B0DYNMOIO,phone,Google,Pixel 8,In Use,Arjun Vega,Australia,2025-12-13,2027-12-13,535.0
+AD-2420,N48RYMFP6Y,laptop,Dell,Latitude 5450,In Use,Lars Clarke,Canada,2024-04-25,2027-04-25,1362.0
+AD-2421,FXSS24G7P,laptop,Apple,MacBook Pro 16 M3 Pro,Spare,,Canada,2025-03-04,2028-03-04,2341.0
+AD-2422,R52CH6MLMRP,phone,Samsung,Galaxy S24,Spare,,Ireland,2021-05-20,2023-05-20,838.0
+AD-2423,M11OJ0OJO,laptop,Asus,ExpertBook B9,In Use,Liam Singh,United Kingdom,2023-09-15,2026-09-15,1362.0
+AD-2424,5CG2BFJEING,laptop,HP,ProBook 440 G11,In Use,Zane Rossi,Germany,2022-12-22,2025-12-22,814.0
+AD-2425,C02O4L5LEM8L,laptop,Apple,MacBook Pro 16 M3 Pro,In Use,Mia Quinn,France,2026-01-13,2029-01-13,3211.0
+AD-2426,R5120AJITQ,phone,Samsung,Galaxy A35,Assigned,Aarav Becker,United Kingdom,2024-11-30,2026-11-30,402.0
+AD-2427,R9G4XCKJNA,laptop,Lenovo,ThinkPad T16 Gen 3,Retired,,United States,2021-04-11,2024-04-11,1627.0
+AD-2428,R5VNW2WNH7W,phone,Samsung,Galaxy A35,Assigned,Meera Alvarez,France,2024-04-05,2026-04-05,413.0
+AD-2429,R9CLVTDSK6PZ,phone,Samsung,Galaxy S24,In Stock,,United States,2024-06-29,2026-06-29,762.0
+AD-2430,5CGDOWYX9C,laptop,HP,ProBook 440 G11,Assigned,Theo Bakker,United Kingdom,2022-03-09,2025-03-09,1151.0
+AD-2431,R5AKE6JI3,phone,Samsung,Galaxy S24,Spare,,United States,2025-11-28,2027-11-28,935.0
+AD-2432,R5553TWZL,phone,Samsung,Galaxy S24,Assigned,Chloe Schmidt,India,2023-06-21,2025-06-21,700.0
+AD-2433,R9LX0CZ72RQP,phone,Samsung,Galaxy A35,In Stock,,United Kingdom,2022-11-02,2024-11-02,410.0
+AD-2434,5CGZW0FTSV,laptop,HP,EliteBook 860 G11,In Use,Rosa Bianchi,Germany,2025-11-08,2028-11-08,1508.0
+AD-2435,BLJMWC9H4W,monitor,Dell,U3224KB,In Use,Carlos Perez,United States,2025-08-27,2028-08-27,1511.0
+AD-2436,R9I227FBX1D,phone,Samsung,Galaxy S24,Retired,,Brazil,2021-06-28,2023-06-28,917.0
+AD-2437,7RZ97PAF,laptop,Dell,Latitude 5450,Spare,,Germany,2022-08-25,2025-08-25,1194.0
+AD-2438,ZYNN2JVU2,phone,Motorola,Moto G84,In Stock,,United States,2021-10-03,2023-10-03,229.0
+AD-2439,5CGA19826FZ,laptop,HP,EliteBook 860 G11,In Use,Hannah Becker,Germany,2026-02-23,2029-02-23,1710.0
+AD-2440,M15K6Q9BQTH,laptop,Asus,ExpertBook B9,In Use,Meera Shah,Spain,2024-06-03,2027-06-03,1579.0
+AD-2441,PFIZRKSEXMG,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Leo Andersson,Germany,2026-01-24,2029-01-24,981.0
+AD-2442,R9S1CIPSY,phone,Samsung,Galaxy S24,In Use,Andre Yadav,India,2025-09-27,2027-09-27,988.0
+AD-2443,PFCE1MUCH,tablet,Lenovo,Tab P12,Retired,,United Kingdom,2022-09-28,2024-09-28,336.0
+AD-2444,0HA6EWCOOFIZ,tablet,Microsoft,Surface Pro 10,In Use,Erik Fernandez,United States,2022-11-01,2024-11-01,1458.0
+AD-2445,5CGQEKH0MP,laptop,HP,EliteBook 860 G11,In Use,Emma Singh,Germany,2023-12-22,2026-12-22,1797.0
+AD-2446,5CGOPBY1JZ,laptop,HP,ProBook 440 G11,In Use,Anders Mehta,Singapore,2025-08-28,2028-08-28,867.0
+AD-2447,R51TWW2W22M,phone,Samsung,Galaxy A35,Retired,,United Kingdom,2021-10-31,2023-10-31,417.0
+AD-2448,PFU4DN5VTVG,tablet,Lenovo,Tab P12,Assigned,Leo Larsen,Germany,2020-12-05,2022-12-05,307.0
+AD-2449,5CGVBGIEJ2F,laptop,HP,ProBook 440 G11,Assigned,Deepa Okafor,Germany,2026-10-24,2029-10-24,1106.0
+AD-2450,HMAW34ZZ,laptop,Dell,Latitude 5450,In Use,Zane Iyer,India,2025-05-26,2028-05-26,1391.0
+AD-2451,IDUC2I7Z,laptop,Dell,XPS 13 9340,Retired,,United States,2022-05-29,2025-05-29,1631.0
+AD-2452,C025C9IDPT4FK,laptop,Apple,MacBook Air 15 M3,In Use,Layla Murphy,United Kingdom,2024-04-09,2027-04-09,1693.0
+AD-2453,5CG7MMHLSMN9X,laptop,HP,ProBook 440 G11,Retired,,Singapore,2021-05-13,2024-05-13,1028.0
+AD-2454,767RPZO,laptop,Dell,Latitude 5450,In Use,Tara Garcia,Canada,2025-04-30,2028-04-30,1497.0
+AD-2455,R57X6E2YGFB,phone,Samsung,Galaxy A35,In Use,Mateo Hughes,Canada,2026-06-19,2028-06-19,414.0
+AD-2456,FLDCCO1H,laptop,Apple,MacBook Air 15 M3,In Use,Astrid Zhang,United Kingdom,2022-11-21,2025-11-21,1536.0
+AD-2457,FN9TB7MHIQV,phone,Apple,iPhone SE 3,In Use,Olivia Singh,India,2024-05-10,2026-05-10,453.0
+AD-2458,DMP9P4H8P5X,phone,Apple,iPhone 15 Pro,In Use,Chloe Becker,United Kingdom,2023-01-13,2025-01-13,1049.0
+AD-2459,FSANC3DJJ,laptop,Apple,MacBook Pro 16 M3 Pro,In Use,Andre Brown,United States,2024-08-09,2027-08-09,2992.0
+AD-2460,5CGGIQ3Q1IH,laptop,HP,EliteBook 860 G11,In Use,Jana Nakamura,India,2024-08-06,2027-08-06,1723.0
+AD-2461,5CGG3ZSW6FSK,laptop,HP,ProBook 440 G11,In Use,Sven Dubois,Singapore,2022-09-14,2025-09-14,967.0
+AD-2462,0H7NCRVVHT4,laptop,Microsoft,Surface Laptop 6,Retired,,France,2022-01-30,2025-01-30,1360.0
+AD-2463,R9XPO34FOF64,laptop,Lenovo,ThinkPad L14 Gen 5,In Repair,Kofi Singh,Germany,2024-04-19,2027-04-19,991.0
+AD-2464,R91HPTPQP6O,laptop,Lenovo,ThinkPad L14 Gen 5,Assigned,Felix Walsh,United States,2023-10-07,2026-10-07,1224.0
+AD-2465,ZYX9M79TTQV,phone,Motorola,Moto G84,Spare,,United Kingdom,2025-06-04,2027-06-04,281.0
+AD-2466,5CGHUVLA3S,laptop,HP,EliteBook 860 G11,In Use,Felix Sousa,United Kingdom,2025-11-26,2028-11-26,2115.0
+AD-2467,F7WFHSS9RN9,laptop,Apple,MacBook Pro 16 M3 Pro,In Use,Ahmed Madsen,Japan,2026-03-14,2029-03-14,2505.0
+AD-2468,N0100A8AZK,laptop,Asus,ExpertBook B9,In Use,Farah Clarke,India,2022-06-19,2025-06-19,1673.0
+AD-2469,R9TROK0EC,laptop,Lenovo,ThinkPad L14 Gen 5,Assigned,Zane Moreau,United Kingdom,2025-04-18,2028-04-18,1214.0
+AD-2470,5CGXNB8ILC,laptop,HP,EliteBook 860 G11,In Use,Jonas Vega,Australia,2022-08-06,2025-08-06,1507.0
+AD-2471,R95095PZD,phone,Samsung,Galaxy A35,In Use,Andre Larsen,India,2022-06-23,2024-06-23,385.0
+AD-2472,7UBESMMK,laptop,Dell,Latitude 5450,In Use,Tara Quinn,India,2025-01-06,2028-01-06,1358.0
+AD-2473,R9G693U13P,laptop,Lenovo,ThinkPad L14 Gen 5,Retired,,France,2022-03-23,2025-03-23,966.0
+AD-2474,3AQP9YYHXWC,phone,Google,Pixel 8,In Stock,,Canada,2025-09-23,2027-09-23,538.0
+AD-2475,EIMZ3RPX9V,laptop,Dell,Latitude 5450,In Repair,Oliver Shah,United States,2022-06-19,2025-06-19,1278.0
+AD-2476,YCOEXV3X9U,laptop,Dell,XPS 13 9340,In Use,Mateo Patel,India,2025-10-28,2028-10-28,1451.0
+AD-2477,DIJDH6JADV,laptop,Dell,Latitude 5450,In Use,Omar Tanaka,Canada,2026-08-04,2029-08-04,1339.0
+AD-2478,M11UPNTCB4,laptop,Asus,ExpertBook B9,In Use,Elena Nakamura,United Kingdom,2025-12-31,2028-12-31,1752.0
+AD-2479,R9LW6OPVYY,phone,Samsung,Galaxy A35,In Stock,,Japan,2021-10-14,2023-10-14,362.0
+AD-2480,R57BCT74J90,phone,Samsung,Galaxy A35,In Use,Oliver Rossi,Germany,2022-11-20,2024-11-20,445.0
+AD-2481,PFF1CCFEP8U,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Zane Chen,India,2024-03-03,2027-03-03,971.0
+AD-2482,C024FUMQIOW,laptop,Apple,MacBook Air 15 M3,Assigned,Zane Thomas,United States,2024-04-10,2027-04-10,1574.0
+AD-2483,5P4SW29DN,laptop,Dell,XPS 13 9340,Retired,,Sweden,2022-05-30,2025-05-30,1563.0
+AD-2484,KSTUVQXO2,laptop,Dell,XPS 13 9340,In Repair,,France,2021-02-11,2024-02-11,1427.0
+AD-2485,ZYLWZDPPKON,phone,Motorola,Moto G84,In Use,Yara Okafor,United States,2023-12-31,2025-12-31,243.0
+AD-2486,Z3L4WVY,laptop,Dell,Latitude 5450,In Repair,,Australia,2021-08-20,2024-08-20,1107.0
+AD-2487,R51SW0UD4,phone,Samsung,Galaxy S24,Retired,,India,2022-04-03,2024-04-03,887.0
+AD-2488,5CGP958VFKLX,laptop,HP,ProBook 440 G11,In Stock,,France,2025-03-22,2028-03-22,843.0
+AD-2489,5CGLE34TXNEKY,laptop,HP,ProBook 440 G11,Retired,,India,2021-10-26,2024-10-26,839.0
+AD-2490,7EB6IMP2,laptop,Dell,XPS 13 9340,Spare,,Singapore,2026-08-12,2029-08-12,1950.0
+AD-2491,5CG0UIUY0PC,laptop,HP,EliteBook 860 G11,In Use,Arjun Fernandez,India,2026-07-20,2029-07-20,1788.0
+AD-2492,5CGPX08A5LM,laptop,HP,ProBook 440 G11,In Use,Alex Agarwal,Singapore,2024-01-04,2027-01-04,1009.0
+AD-2493,0FHEAGQOXR,laptop,Microsoft,Surface Laptop 6,In Use,Tara Shah,France,2023-10-04,2026-10-04,1288.0
+AD-2494,GXED2YW,laptop,Dell,XPS 13 9340,In Use,Arjun Moreau,Singapore,2026-05-05,2029-05-05,1489.0
+AD-2495,FE5IZBUV9O5,phone,Apple,iPhone SE 3,Spare,,India,2023-01-22,2025-01-22,435.0
+AD-2496,5CGPWK0KUD,monitor,HP,M27fq,In Use,Hana Rossi,France,2025-02-12,2028-02-12,227.0
+AD-2497,0FMGFX13D64W,laptop,Microsoft,Surface Laptop 6,In Use,Emma Meyer,France,2022-04-03,2025-04-03,1751.0
+AD-2498,404NL5QQ81K,monitor,LG,27UP850N,In Use,Ibrahim Lopez,Germany,2023-04-17,2026-04-17,412.0
+AD-2499,R5P56YVSKY,monitor,Samsung,ViewFinity S8,In Use,Aditi Sousa,Germany,2024-11-15,2027-11-15,422.0
+AD-2500,PFJEEI6BV601,laptop,Lenovo,ThinkPad L14 Gen 5,In Stock,,United States,2022-04-30,2025-04-30,1140.0
+AD-2501,5CGNAJ6RXBTJW,laptop,HP,EliteBook 860 G11,In Use,Rohan Hughes,Spain,2023-05-07,2026-05-07,2051.0
+AD-2502,5CG1R37UX7DP,laptop,HP,ProBook 440 G11,In Use,Gabriel Rao,Germany,2023-08-22,2026-08-22,914.0
+AD-2503,PFERJAXA7XS,tablet,Lenovo,Tab P12,In Use,Hannah Murphy,Germany,2025-07-19,2027-07-19,305.0
+AD-2504,ZYIO2BPV7,phone,Motorola,Moto G84,In Use,Ivan Zhang,India,2025-09-28,2027-09-28,226.0
+AD-2505,JS6FYDPLFB,laptop,Dell,Latitude 5450,In Repair,,United States,2023-07-02,2026-07-02,1246.0
+AD-2506,R5CMC5T5P,phone,Samsung,Galaxy A35,In Stock,,Germany,2023-04-26,2025-04-26,385.0
+AD-2507,DMP8JOUNFW,tablet,Apple,iPad Pro 11 M4,In Use,Mateo Tanaka,Germany,2023-03-30,2025-03-30,1020.0
+AD-2508,5CG9CGVAK3,monitor,HP,M27fq,Retired,,United Kingdom,2023-01-17,2026-01-17,325.0
+AD-2509,R9ZA37L7CA3T,tablet,Samsung,Galaxy Tab S9 FE,Retired,,United Kingdom,2026-06-27,2028-06-27,388.0
+AD-2510,DMP8OR83NNF,laptop,Apple,MacBook Air 15 M3,Assigned,Daniel Brown,United States,2025-08-07,2028-08-07,1403.0
+AD-2511,C020GAFZ3JV,laptop,Apple,MacBook Pro 16 M3 Pro,In Use,Andre Singh,Germany,2026-11-15,2029-11-15,2381.0
+AD-2512,DMPYU2UZFJYBN,phone,Apple,iPhone SE 3,In Stock,,United States,2021-06-01,2023-06-01,591.0
+AD-2513,C02UYGCER4,laptop,Apple,MacBook Pro 16 M3 Pro,In Stock,,France,2025-02-03,2028-02-03,2715.0
+AD-2514,F9I1KOCA,laptop,Apple,MacBook Air 15 M3,Spare,,Germany,2023-01-25,2026-01-25,1523.0
+AD-2515,R91JMMPIU6,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Hana Quinn,France,2024-03-09,2027-03-09,1572.0
+AD-2516,404NYWFJOX8Z,monitor,LG,27UP850N,In Stock,,Germany,2022-12-11,2025-12-11,338.0
+AD-2517,187USRLA10,monitor,Dell,U3224KB,In Use,Diego Meyer,India,2024-01-20,2027-01-20,1892.0
+AD-2518,0HVNRF2EYR2,laptop,Microsoft,Surface Laptop 6,In Use,Zane Zhang,India,2022-08-27,2025-08-27,1506.0
+AD-2519,5CGX9RK777,laptop,HP,EliteBook 860 G11,Retired,,Australia,2021-09-19,2024-09-19,1623.0
+AD-2520,0F3DB6J7JB2W,laptop,Microsoft,Surface Laptop 6,In Use,Yara Patel,India,2022-12-16,2025-12-16,1330.0
+AD-2521,5CGYYQ4EH8,laptop,HP,EliteBook 860 G11,Retired,,Australia,2023-01-18,2026-01-18,1707.0
+AD-2522,R5N1WETRK2TS,phone,Samsung,Galaxy A35,In Stock,,Sweden,2025-08-10,2027-08-10,412.0
+AD-2523,R99QH9TVJP,laptop,Lenovo,ThinkPad L14 Gen 5,Assigned,Daniel Vega,India,2021-03-02,2024-03-02,928.0
+AD-2524,DMP3X4R8OCNS,phone,Apple,iPhone 15 Pro,In Use,Pablo Kapoor,Netherlands,2024-12-15,2026-12-15,945.0
+AD-2525,C02AV2G3LVAK,laptop,Apple,MacBook Air 15 M3,Retired,,France,2021-04-16,2024-04-16,1535.0
+AD-2526,7B0JM9PT2O,laptop,Dell,XPS 13 9340,In Use,Maya Gupta,United Kingdom,2025-11-21,2028-11-21,1563.0
+AD-2527,R99FC88SS,tablet,Samsung,Galaxy Tab S9 FE,In Use,Anna Silva,Ireland,2024-05-20,2026-05-20,482.0
+AD-2528,R9F0VEAKE,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Alex Fernandez,United Kingdom,2026-08-23,2029-08-23,1266.0
+AD-2529,R9CT4EYQR8,laptop,Lenovo,ThinkPad T16 Gen 3,In Use,Jack Nakamura,India,2024-09-02,2027-09-02,1637.0
+AD-2530,DMPI40ZK2E,tablet,Apple,iPad Pro 11 M4,In Use,Yara Fischer,India,2024-10-26,2026-10-26,1312.0
+AD-2531,C027ZV2186G,laptop,Apple,MacBook Pro 16 M3 Pro,In Repair,,United States,2022-05-09,2025-05-09,2621.0
+AD-2532,DMP2LRPSWVTL,laptop,Apple,MacBook Pro 16 M3 Pro,Assigned,Hugo Eriksen,Australia,2025-10-16,2028-10-16,2981.0
+AD-2533,R9YIM0XMED,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Ananya Perez,Canada,2022-12-07,2025-12-07,1038.0
+AD-2534,5CGZRNTQNPDW,laptop,HP,EliteBook 860 G11,In Use,Yara Santos,Spain,2026-03-01,2029-03-01,1527.0
+AD-2535,5CG3KRMQ93,laptop,HP,EliteBook 860 G11,In Stock,,United States,2023-09-10,2026-09-10,1529.0
+AD-2536,DMP5LNEZPF43,phone,Apple,iPhone 15 Pro,Assigned,Olivia Khan,Singapore,2025-01-13,2027-01-13,1099.0
+AD-2537,5CGU525PK6,laptop,HP,ProBook 440 G11,In Use,Omar Garcia,India,2026-04-29,2029-04-29,1136.0
+AD-2538,5CGDOSWKJK7,laptop,HP,ProBook 440 G11,In Use,Aarav Jensen,Canada,2023-10-12,2026-10-12,1012.0
+AD-2539,C02IGR9EXV1,laptop,Apple,MacBook Air 15 M3,In Use,Farah Yadav,Netherlands,2025-07-29,2028-07-29,1530.0
+AD-2540,R9S5DDHHS,laptop,Lenovo,ThinkPad L14 Gen 5,In Use,Nadia Andersson,United States,2023-11-30,2026-11-30,1118.0
+AD-2541,FABTJF82EE,tablet,Apple,iPad Pro 11 M4,In Use,Katya Meyer,Singapore,2023-12-31,2025-12-31,1074.0
+AD-2542,5CG28BAU8U4YZ,laptop,HP,ProBook 440 G11,Retired,,United States,2025-11-03,2028-11-03,949.0
+AD-2543,DMPRZENA19027,laptop,Apple,MacBook Air 15 M3,In Use,Jonas Quinn,Spain,2023-06-19,2026-06-19,1212.0
+AD-2544,N0XUF6EIE,laptop,Asus,ExpertBook B9,In Use,Meera Meyer,Australia,2022-06-21,2025-06-21,1432.0
+AD-2545,N0XBAADF8,laptop,Asus,ExpertBook B9,Retired,,Ireland,2021-06-24,2024-06-24,1419.0
+AD-2546,5CGG8UHYZQM72,laptop,HP,ProBook 440 G11,Spare,,France,2025-08-25,2028-08-25,1101.0
+AD-2547,F7QLI496P,tablet,Apple,iPad Pro 11 M4,Assigned,Ivan Rossi,Germany,2020-12-04,2022-12-04,983.0
+AD-2548,C02ECELF0ZG,laptop,Apple,MacBook Pro 16 M3 Pro,In Use,Kabir Perez,Netherlands,2024-02-13,2027-02-13,2757.0
+AD-2549,FDQGMQEBH7A,laptop,Apple,MacBook Pro 16 M3 Pro,In Use,Farah Hughes,United States,2026-04-15,2029-04-15,2483.0
+AD-2550,C024YYMHWO,laptop,Apple,MacBook Air 15 M3,Retired,,Netherlands,2020-12-21,2023-12-21,1426.0
+AD-2551,5CGNZCO2CGE6,monitor,HP,M27fq,In Use,Victor Fernandez,United Kingdom,2026-03-13,2029-03-13,249.0
+AD-2552,0HNEUQNHLQ1M,laptop,Microsoft,Surface Laptop 6,In Use,Aarav Meyer,India,2022-08-29,2025-08-29,1741.0
+AD-2553,C02IFWEINKO,laptop,Apple,MacBook Air 15 M3,Retired,,United Kingdom,2022-04-27,2025-04-27,1365.0
+AD-2554,M1T0W26IHV,laptop,Asus,ExpertBook B9,In Use,Yusuf Chen,Netherlands,2023-11-24,2026-11-24,1541.0
+AD-2555,C02A6E22DO,tablet,Apple,iPad Pro 11 M4,Assigned,Jack Clarke,Germany,2024-06-30,2026-06-30,1013.0
+AD-2556,ZYF2P59BOK,phone,Motorola,Moto G84,In Use,Ahmed Kowalski,Canada,2025-05-02,2027-05-02,200.0
+AD-2557,C024D41QP945,phone,Apple,iPhone 15 Pro,In Use,Yara Bakker,Singapore,2026-11-22,2028-11-22,1188.0
+AD-2558,FKKYQBX4U,tablet,Apple,iPad Air 11 M2,In Use,Noor Bianchi,India,2022-06-06,2024-06-06,819.0
+AD-2559,5CG4VLM0A7H4I,laptop,HP,ProBook 440 G11,Retired,,France,2020-12-07,2023-12-07,885.0
+AD-2560,7CXSR46SWPP,laptop,Dell,Latitude 5450,Retired,,India,2021-06-19,2024-06-19,1194.0

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfaf9">
+  <title>Asset Desk — Hardware Operations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="Asset Desk home"><span class="brand-icon">A</span><span>asset<span class="brand-light">desk</span></span></a>
+    <div class="org"><span class="org-mark">A</span><span><b>Reva Cloud</b><small>Asset Desk demo</small></span></div>
+    <p class="nav-label">WORKSPACE</p>
+    <button class="nav active" data-view="overview"><span>▦</span> Overview</button>
+    <button class="nav" data-view="inventory"><span>▤</span> Inventory <i id="nav-count">0</i></button>
+    <button class="nav" data-view="assistant"><span>✳</span> AI Assistant <i class="pill-count" id="review-count">0</i></button>
+    <button id="help-open" class="sidebar-bottom" type="button" aria-haspopup="dialog">
+      <span class="help-icon">?</span><span class="help-copy"><b>Need a hand?</b><small>Open the help center</small></span><span class="help-arrow">↗</span>
+    </button>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="crumb">Workspace <span>/</span> <b id="crumb-current">Overview</b></div>
+      <div class="top-actions">
+        <span class="live-dot checking" id="backend-dot"></span><span class="status-text" id="backend-status">Checking API…</span>
+        <button class="icon-btn" id="global-search" aria-label="Search inventory" title="Search inventory">⌕</button>
+        <button class="icon-btn" id="open-assistant" aria-label="Open AI Assistant" title="Open AI Assistant">✳</button>
+      </div>
+    </header>
+
+    <section id="overview-view" class="view">
+      <div class="page-head">
+        <div><p class="eyebrow" id="today-label">HARDWARE OPERATIONS</p><h1>Asset Desk<span class="title-dot">.</span></h1><p class="subhead">A clear view of your devices, wherever work happens.</p></div>
+        <button class="primary" data-action="add-device">＋ &nbsp;Add device</button>
+      </div>
+      <div class="stat-grid">
+        <article class="stat-card"><div class="stat-top"><span>Total devices</span><span class="stat-icon blue">▤</span></div><strong id="total-stat">—</strong><div class="stat-foot">In your managed inventory</div></article>
+        <article class="stat-card"><div class="stat-top"><span>In use</span><span class="stat-icon green">✓</span></div><strong id="inuse-stat">—</strong><div class="stat-foot">Assigned and active</div></article>
+        <article class="stat-card"><div class="stat-top"><span>Needs attention</span><span class="stat-icon orange">!</span></div><strong id="attention-stat">—</strong><div class="stat-foot">Records with data quality issues</div></article>
+        <article class="stat-card"><div class="stat-top"><span>Countries</span><span class="stat-icon purple">◎</span></div><strong id="countries-stat">—</strong><div class="stat-foot">Locations represented</div></article>
+      </div>
+      <div class="content-grid">
+        <section class="panel inventory-panel"><div class="panel-head"><div><h2>Inventory preview</h2><p>Latest asset tags in your fleet</p></div><button class="text-button" data-view-link="inventory">View inventory <span>→</span></button></div><div class="table-wrap"><table><thead><tr><th>DEVICE</th><th>STATUS</th><th>ASSIGNED TO</th><th>LOCATION</th></tr></thead><tbody id="recent-rows"></tbody></table></div></section>
+        <section class="panel status-panel"><div class="panel-head"><div><h2>Device status</h2><p>Current fleet distribution</p></div></div><div class="donut-wrap"><div class="donut" id="donut"><div><b id="donut-total">—</b><small>devices</small></div></div><div id="status-legend" class="legend"></div></div><div class="status-foot"><span class="live-dot"></span><span id="refreshed-at">Loading inventory…</span></div></section>
+      </div>
+      <section class="panel country-panel"><div class="panel-head"><div><h2>Devices by location</h2><p>Largest country groups</p></div><button class="text-button" data-view-link="inventory">View all <span>→</span></button></div><div class="country-list" id="country-list"></div></section>
+    </section>
+
+    <section id="inventory-view" class="view hidden">
+      <div class="page-head"><div><p class="eyebrow">ASSET MANAGEMENT</p><h1>Inventory<span class="title-dot">.</span></h1><p class="subhead">Search, filter, import, and update hardware records.</p></div><div class="head-actions"><button class="secondary" id="import-csv">↑ &nbsp;Import CSV</button><button class="primary" data-action="add-device">＋ &nbsp;Add device</button></div></div>
+      <div class="panel inventory-full"><div class="toolbar"><div class="search"><span>⌕</span><input id="search" placeholder="Search by name, asset tag, serial…" aria-label="Search inventory"></div><select id="country-filter" aria-label="Filter by country"><option value="">All locations</option></select><select id="status-filter" aria-label="Filter by status"><option value="">All statuses</option></select><select id="type-filter" aria-label="Filter by device type"><option value="">All types</option></select><button class="refresh" id="refresh" aria-label="Refresh inventory" title="Refresh inventory">↻</button></div>
+        <div class="table-wrap"><table><thead><tr><th>ASSET</th><th>TYPE / MODEL</th><th>SERIAL NUMBER</th><th>STATUS</th><th>ASSIGNED TO</th><th>LOCATION</th><th></th></tr></thead><tbody id="device-rows"></tbody></table></div>
+        <div class="pager"><span id="page-info">Loading…</span><div><button id="prev" aria-label="Previous page">←</button><button id="next" aria-label="Next page">→</button></div></div>
+      </div>
+    </section>
+
+    <section id="assistant-view" class="view hidden">
+      <div class="page-head"><div><p class="eyebrow">DATA QUALITY</p><h1>AI Assistant<span class="title-dot">.</span></h1><p class="subhead">Review suggested fixes. Your data changes only after you approve.</p></div><button class="primary" id="generate">✳ &nbsp;Find issues</button></div>
+      <div class="assistant-banner"><div class="banner-icon">✳</div><div><b>Human review stays in control</b><p>Suggestions are reviewed individually. Nothing changes until you approve it.</p></div><span class="mock-chip">MOCK MODE</span></div>
+      <div class="review-header"><div><h2>Suggestions <span id="suggestion-total" class="count-badge">0</span></h2><p>Review each recommendation and its confidence score.</p></div><select id="suggestion-state" aria-label="Suggestion status"><option value="pending">Pending review</option><option value="approved">Approved</option><option value="rejected">Rejected</option></select></div>
+      <div id="suggestions" class="suggestion-list"></div>
+      <section class="panel issues-panel"><div class="panel-head"><div><h2>Issues needing manual review</h2><p>Ambiguous records are flagged without guessing a replacement value.</p></div></div><div class="table-wrap"><table><thead><tr><th>ASSET TAG</th><th>FIELD</th><th>VALUE</th><th>WHY IT NEEDS REVIEW</th></tr></thead><tbody id="issue-rows"></tbody></table></div></section>
+    </section>
+  </main>
+
+  <dialog id="edit-dialog"><form method="dialog" id="edit-form"><div class="dialog-head"><div><p class="eyebrow">DEVICE RECORD</p><h2>Edit device</h2></div><button class="close" value="cancel" aria-label="Close">×</button></div><div id="edit-fields" class="form-grid"></div><div class="dialog-actions"><button class="secondary" value="cancel">Cancel</button><button class="primary" value="default">Save changes</button></div></form></dialog>
+
+  <dialog id="add-dialog"><form id="add-form"><div class="dialog-head"><div><p class="eyebrow">NEW ASSET</p><h2>Add device</h2></div><button class="close" id="add-close" type="button" aria-label="Close">×</button></div><div class="form-grid">
+    <div class="form-field"><label for="add-asset-tag">Asset tag *</label><input id="add-asset-tag" name="asset_tag" required maxlength="60" placeholder="AD-1301"></div><div class="form-field"><label for="add-serial">Serial number</label><input id="add-serial" name="serial_number"></div>
+    <div class="form-field"><label for="add-type">Device type *</label><select id="add-type" name="device_type" required><option value="">Select type</option><option>laptop</option><option>phone</option><option>tablet</option><option>monitor</option><option>other</option></select></div><div class="form-field"><label for="add-maker">Manufacturer *</label><input id="add-maker" name="manufacturer" required placeholder="Apple"></div>
+    <div class="form-field"><label for="add-model">Model *</label><input id="add-model" name="model" required placeholder="MacBook Pro 14"></div><div class="form-field"><label for="add-status">Status</label><select id="add-status" name="status"><option>In Stock</option><option>In Use</option><option>In Repair</option><option>Retired</option></select></div>
+    <div class="form-field"><label for="add-assignee">Assigned to</label><input id="add-assignee" name="assigned_to"></div><div class="form-field"><label for="add-country">Country *</label><input id="add-country" name="country" required placeholder="India"></div>
+    <div class="form-field"><label for="add-purchase">Purchase date</label><input id="add-purchase" name="purchase_date" type="date"></div><div class="form-field"><label for="add-warranty">Warranty end</label><input id="add-warranty" name="warranty_end" type="date"></div><div class="form-field"><label for="add-cost">Cost</label><input id="add-cost" name="cost" type="number" min="0" step="0.01"></div>
+  </div><div class="dialog-actions"><button class="secondary" id="add-cancel" type="button">Cancel</button><button class="primary" type="submit">Save device</button></div></form></dialog>
+
+  <dialog id="import-dialog" class="help-dialog"><div class="dialog-head"><div><p class="eyebrow">INVENTORY IMPORT</p><h2>Import a CSV file</h2></div><button class="close" id="import-close" type="button" aria-label="Close">×</button></div><div class="help-content"><p class="help-intro">New rows are added to your inventory. Existing asset tags are skipped, so this will not replace current records.</p><div class="import-format"><b>CSV columns</b><code>asset_tag, serial_number, device_type, manufacturer, model, status, assigned_to, country, purchase_date, warranty_end, cost</code><small>Include every column shown above; other values may be left blank. Each row needs an asset tag. Dates should use YYYY-MM-DD and cost should be a non-negative number.</small></div><div class="dialog-actions import-actions"><a id="download-template" class="secondary" download="asset-desk-template.csv">Download template</a><button class="primary" id="choose-csv" type="button">Choose CSV</button></div><input id="csv-file" type="file" accept=".csv,text/csv" hidden></div></dialog>
+
+  <dialog id="help-dialog" class="help-dialog"><div class="dialog-head"><div><p class="eyebrow">ASSET DESK SUPPORT</p><h2>Need a hand?</h2></div><button class="close" id="help-close" type="button" aria-label="Close help">×</button></div><div class="help-content"><p class="help-intro">Quick steps to get Asset Desk working.</p><div class="help-check"><span id="api-indicator" class="check-indicator"></span><div><b id="api-check-title">Checking backend…</b><small id="api-check-detail">Testing the connection to the Asset Desk API.</small></div><button id="api-retry" class="secondary" type="button">Check again</button></div><div class="help-steps"><h3>Start both services</h3><p><b>1. Backend</b> — in Terminal 1, from the project’s <code>backend</code> folder:</p><pre>PYTHONPATH=. uvicorn app.main:app --reload --port 8000</pre><p><b>2. Frontend</b> — in Terminal 2, from the project root:</p><pre>PORT=3001 node frontend/server.mjs</pre><p>Then open <code>http://localhost:3001</code>. Keep both terminals running.</p></div><div class="help-links"><button type="button" data-help-view="inventory">Open inventory →</button><button type="button" data-help-view="assistant">Open AI Assistant →</button><a href="http://localhost:8000/docs" target="_blank" rel="noreferrer">API docs ↗</a></div></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
